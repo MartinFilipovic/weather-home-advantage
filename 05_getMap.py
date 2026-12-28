@@ -45,7 +45,8 @@ center_lon = df_teams["longitude"].mean()
 
 # NOTE: 'OpenStreetMap' requires no API key and is completely free
 m = folium.Map(
-    location=[center_lat, center_lon], zoom_start=5, tiles="OpenStreetMap"
+            location=[center_lat, center_lon], zoom_start=6,
+    tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", attr="Tiles © Esri"
 )
 
 
@@ -88,7 +89,7 @@ legend_html = """
                 bottom: 50px; right: 50px; width: 180px; height: 110px; 
                 background-color: white; z-index:9999; font-size:14px;
                 border:2px solid grey; border-radius: 5px; padding: 10px;">
-      <b>Ligen-Legende</b><br>
+            <b>Leagues</b><br>
       <i class="fa fa-map-marker" style="color:blue"></i> Premier League<br>
       <i class="fa fa-map-marker" style="color:red"></i> Bundesliga<br>
       <i class="fa fa-map-marker" style="color:orange"></i> La Liga

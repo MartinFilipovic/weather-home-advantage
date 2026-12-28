@@ -2059,17 +2059,17 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 540711,Bundesliga,2025/26,34,2026-05-16T13:30:00Z,FINISHED,3,Bayer 04 Leverkusen,7,Hamburger SV,1,1,D,BayArena,Leverkusen,Deutschland,51.0303,6.98432
 438482,La Liga,2023/24,1,2023-08-11T17:30:00Z,FINISHED,267,UD Almería,87,Rayo Vallecano de Madrid,0,2,A,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
 438479,La Liga,2023/24,1,2023-08-11T20:00:00Z,FINISHED,559,Sevilla FC,95,Valencia CF,1,2,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
-438481,La Liga,2023/24,1,2023-08-12T15:00:00Z,FINISHED,92,Real Sociedad de Fútbol,298,Girona FC,1,1,D,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438481,La Liga,2023/24,1,2023-08-12T15:00:00Z,FINISHED,92,Real Sociedad de Fútbol,298,Girona FC,1,1,D,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438483,La Liga,2023/24,1,2023-08-12T17:30:00Z,FINISHED,275,UD Las Palmas,89,RCD Mallorca,1,1,D,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 438474,La Liga,2023/24,1,2023-08-12T19:30:00Z,FINISHED,77,Athletic Club,86,Real Madrid CF,0,2,A,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 438476,La Liga,2023/24,1,2023-08-13T15:00:00Z,FINISHED,558,RC Celta de Vigo,79,CA Osasuna,0,2,A,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
-438480,La Liga,2023/24,1,2023-08-13T17:30:00Z,FINISHED,94,Villarreal CF,90,Real Betis Balompié,1,2,A,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438480,La Liga,2023/24,1,2023-08-13T17:30:00Z,FINISHED,94,Villarreal CF,90,Real Betis Balompié,1,2,A,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438478,La Liga,2023/24,1,2023-08-13T19:30:00Z,FINISHED,82,Getafe CF,81,FC Barcelona,0,0,D,Coliseum,Getafe,Spanien,40.30571,-3.73295
 438477,La Liga,2023/24,1,2023-08-14T17:30:00Z,FINISHED,264,Cádiz CF,263,Deportivo Alavés,1,0,H,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
 438475,La Liga,2023/24,1,2023-08-14T19:30:00Z,FINISHED,78,Club Atlético de Madrid,83,Granada CF,3,1,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
-438491,La Liga,2023/24,2,2023-08-18T17:30:00Z,FINISHED,89,RCD Mallorca,94,Villarreal CF,0,1,A,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438491,La Liga,2023/24,2,2023-08-18T17:30:00Z,FINISHED,89,RCD Mallorca,94,Villarreal CF,0,1,A,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438490,La Liga,2023/24,2,2023-08-18T19:30:00Z,FINISHED,95,Valencia CF,275,UD Las Palmas,1,0,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
-438492,La Liga,2023/24,2,2023-08-19T15:00:00Z,FINISHED,92,Real Sociedad de Fútbol,558,RC Celta de Vigo,1,1,D,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438492,La Liga,2023/24,2,2023-08-19T15:00:00Z,FINISHED,92,Real Sociedad de Fútbol,558,RC Celta de Vigo,1,1,D,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438493,La Liga,2023/24,2,2023-08-19T17:30:00Z,FINISHED,267,UD Almería,86,Real Madrid CF,1,3,A,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
 438485,La Liga,2023/24,2,2023-08-19T19:30:00Z,FINISHED,79,CA Osasuna,77,Athletic Club,0,2,A,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 438488,La Liga,2023/24,2,2023-08-20T17:00:00Z,FINISHED,298,Girona FC,82,Getafe CF,3,0,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
@@ -2082,19 +2082,19 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438496,La Liga,2023/24,3,2023-08-26T17:00:00Z,FINISHED,264,Cádiz CF,267,UD Almería,1,1,D,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
 438498,La Liga,2023/24,3,2023-08-26T17:30:00Z,FINISHED,83,Granada CF,89,RCD Mallorca,3,2,H,Estadio Nuevo Los Cármenes,Granada,Spanien,37.18817,-3.60667
 438499,La Liga,2023/24,3,2023-08-26T19:30:00Z,FINISHED,559,Sevilla FC,298,Girona FC,1,2,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
-438501,La Liga,2023/24,3,2023-08-27T15:30:00Z,FINISHED,94,Villarreal CF,81,FC Barcelona,3,4,A,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438501,La Liga,2023/24,3,2023-08-27T15:30:00Z,FINISHED,94,Villarreal CF,81,FC Barcelona,3,4,A,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438500,La Liga,2023/24,3,2023-08-27T17:30:00Z,FINISHED,95,Valencia CF,79,CA Osasuna,1,2,A,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 438494,La Liga,2023/24,3,2023-08-27T19:30:00Z,FINISHED,77,Athletic Club,90,Real Betis Balompié,4,2,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 438497,La Liga,2023/24,3,2023-08-28T17:30:00Z,FINISHED,82,Getafe CF,263,Deportivo Alavés,1,0,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
 438502,La Liga,2023/24,3,2023-08-28T19:30:00Z,FINISHED,87,Rayo Vallecano de Madrid,78,Club Atlético de Madrid,0,7,A,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 438508,La Liga,2023/24,4,2023-09-01T17:30:00Z,FINISHED,264,Cádiz CF,94,Villarreal CF,3,1,H,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
 438513,La Liga,2023/24,4,2023-09-01T20:00:00Z,FINISHED,267,UD Almería,558,RC Celta de Vigo,2,3,A,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
-438512,La Liga,2023/24,4,2023-09-02T12:00:00Z,FINISHED,92,Real Sociedad de Fútbol,83,Granada CF,5,3,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438512,La Liga,2023/24,4,2023-09-02T12:00:00Z,FINISHED,92,Real Sociedad de Fútbol,83,Granada CF,5,3,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438511,La Liga,2023/24,4,2023-09-02T14:15:00Z,FINISHED,86,Real Madrid CF,82,Getafe CF,2,1,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 438507,La Liga,2023/24,4,2023-09-02T16:30:00Z,FINISHED,263,Deportivo Alavés,95,Valencia CF,1,0,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 438505,La Liga,2023/24,4,2023-09-02T19:00:00Z,FINISHED,90,Real Betis Balompié,87,Rayo Vallecano de Madrid,1,0,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 438509,La Liga,2023/24,4,2023-09-03T12:00:00Z,FINISHED,298,Girona FC,275,UD Las Palmas,1,0,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
-438510,La Liga,2023/24,4,2023-09-03T14:15:00Z,FINISHED,89,RCD Mallorca,77,Athletic Club,0,0,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438510,La Liga,2023/24,4,2023-09-03T14:15:00Z,FINISHED,89,RCD Mallorca,77,Athletic Club,0,0,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438506,La Liga,2023/24,4,2023-09-03T19:00:00Z,FINISHED,79,CA Osasuna,81,FC Barcelona,1,2,A,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 438522,La Liga,2023/24,5,2023-09-15T19:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,263,Deportivo Alavés,2,0,H,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 438514,La Liga,2023/24,5,2023-09-16T12:00:00Z,FINISHED,77,Athletic Club,264,Cádiz CF,3,0,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
@@ -2102,7 +2102,7 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438515,La Liga,2023/24,5,2023-09-16T16:30:00Z,FINISHED,558,RC Celta de Vigo,89,RCD Mallorca,0,1,A,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 438516,La Liga,2023/24,5,2023-09-16T19:00:00Z,FINISHED,81,FC Barcelona,90,Real Betis Balompié,5,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 438517,La Liga,2023/24,5,2023-09-17T12:00:00Z,FINISHED,82,Getafe CF,79,CA Osasuna,3,2,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
-438521,La Liga,2023/24,5,2023-09-17T14:15:00Z,FINISHED,94,Villarreal CF,267,UD Almería,2,1,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438521,La Liga,2023/24,5,2023-09-17T14:15:00Z,FINISHED,94,Villarreal CF,267,UD Almería,2,1,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438519,La Liga,2023/24,5,2023-09-17T16:30:00Z,FINISHED,559,Sevilla FC,275,UD Las Palmas,1,0,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 438523,La Liga,2023/24,5,2023-09-17T19:00:00Z,FINISHED,86,Real Madrid CF,92,Real Sociedad de Fútbol,2,1,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 438518,La Liga,2023/24,5,2023-09-18T19:00:00Z,FINISHED,83,Granada CF,298,Girona FC,2,4,A,Estadio Nuevo Los Cármenes,Granada,Spanien,37.18817,-3.60667
@@ -2111,15 +2111,15 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438526,La Liga,2023/24,6,2023-09-23T14:15:00Z,FINISHED,79,CA Osasuna,559,Sevilla FC,0,0,D,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 438528,La Liga,2023/24,6,2023-09-23T16:30:00Z,FINISHED,81,FC Barcelona,558,RC Celta de Vigo,3,2,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 438532,La Liga,2023/24,6,2023-09-23T19:00:00Z,FINISHED,267,UD Almería,95,Valencia CF,2,2,D,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
-438531,La Liga,2023/24,6,2023-09-24T12:00:00Z,FINISHED,92,Real Sociedad de Fútbol,82,Getafe CF,4,3,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438531,La Liga,2023/24,6,2023-09-24T12:00:00Z,FINISHED,92,Real Sociedad de Fútbol,82,Getafe CF,4,3,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438530,La Liga,2023/24,6,2023-09-24T14:15:00Z,FINISHED,87,Rayo Vallecano de Madrid,94,Villarreal CF,1,1,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 438533,La Liga,2023/24,6,2023-09-24T16:30:00Z,FINISHED,275,UD Las Palmas,83,Granada CF,1,0,H,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 438525,La Liga,2023/24,6,2023-09-24T16:30:00Z,FINISHED,90,Real Betis Balompié,264,Cádiz CF,1,1,D,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 438524,La Liga,2023/24,6,2023-09-24T19:00:00Z,FINISHED,78,Club Atlético de Madrid,86,Real Madrid CF,3,1,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 438539,La Liga,2023/24,7,2023-09-26T17:00:00Z,FINISHED,559,Sevilla FC,267,UD Almería,5,1,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
-438542,La Liga,2023/24,7,2023-09-26T19:30:00Z,FINISHED,89,RCD Mallorca,81,FC Barcelona,2,2,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438542,La Liga,2023/24,7,2023-09-26T19:30:00Z,FINISHED,89,RCD Mallorca,81,FC Barcelona,2,2,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438534,La Liga,2023/24,7,2023-09-27T17:00:00Z,FINISHED,77,Athletic Club,82,Getafe CF,2,2,D,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
-438541,La Liga,2023/24,7,2023-09-27T17:00:00Z,FINISHED,94,Villarreal CF,298,Girona FC,1,2,A,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438541,La Liga,2023/24,7,2023-09-27T17:00:00Z,FINISHED,94,Villarreal CF,298,Girona FC,1,2,A,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438543,La Liga,2023/24,7,2023-09-27T17:00:00Z,FINISHED,86,Real Madrid CF,275,UD Las Palmas,2,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 438537,La Liga,2023/24,7,2023-09-27T19:30:00Z,FINISHED,264,Cádiz CF,87,Rayo Vallecano de Madrid,0,0,D,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
 438540,La Liga,2023/24,7,2023-09-27T19:30:00Z,FINISHED,95,Valencia CF,92,Real Sociedad de Fútbol,0,1,A,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
@@ -2130,7 +2130,7 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438548,La Liga,2023/24,8,2023-09-30T12:00:00Z,FINISHED,82,Getafe CF,94,Villarreal CF,0,0,D,Coliseum,Getafe,Spanien,40.30571,-3.73295
 438550,La Liga,2023/24,8,2023-09-30T14:15:00Z,FINISHED,87,Rayo Vallecano de Madrid,89,RCD Mallorca,2,2,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 438549,La Liga,2023/24,8,2023-09-30T16:30:00Z,FINISHED,298,Girona FC,86,Real Madrid CF,0,3,A,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
-438551,La Liga,2023/24,8,2023-09-30T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,77,Athletic Club,3,0,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438551,La Liga,2023/24,8,2023-09-30T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,77,Athletic Club,3,0,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438552,La Liga,2023/24,8,2023-10-01T12:00:00Z,FINISHED,267,UD Almería,83,Granada CF,3,3,D,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
 438546,La Liga,2023/24,8,2023-10-01T14:15:00Z,FINISHED,263,Deportivo Alavés,79,CA Osasuna,0,2,A,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 438544,La Liga,2023/24,8,2023-10-01T19:00:00Z,FINISHED,78,Club Atlético de Madrid,264,Cádiz CF,3,2,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
@@ -2139,27 +2139,27 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438554,La Liga,2023/24,9,2023-10-06T19:00:00Z,FINISHED,77,Athletic Club,267,UD Almería,3,0,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 438558,La Liga,2023/24,9,2023-10-07T12:00:00Z,FINISHED,264,Cádiz CF,298,Girona FC,0,1,A,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
 438563,La Liga,2023/24,9,2023-10-07T14:15:00Z,FINISHED,86,Real Madrid CF,79,CA Osasuna,4,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
-438562,La Liga,2023/24,9,2023-10-07T16:30:00Z,FINISHED,89,RCD Mallorca,95,Valencia CF,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438562,La Liga,2023/24,9,2023-10-07T16:30:00Z,FINISHED,89,RCD Mallorca,95,Valencia CF,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438560,La Liga,2023/24,9,2023-10-07T19:00:00Z,FINISHED,559,Sevilla FC,87,Rayo Vallecano de Madrid,2,2,D,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
-438561,La Liga,2023/24,9,2023-10-08T12:00:00Z,FINISHED,94,Villarreal CF,275,UD Las Palmas,1,2,A,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438561,La Liga,2023/24,9,2023-10-08T12:00:00Z,FINISHED,94,Villarreal CF,275,UD Las Palmas,1,2,A,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438555,La Liga,2023/24,9,2023-10-08T14:15:00Z,FINISHED,78,Club Atlético de Madrid,92,Real Sociedad de Fútbol,2,1,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 438556,La Liga,2023/24,9,2023-10-08T16:30:00Z,FINISHED,558,RC Celta de Vigo,82,Getafe CF,2,2,D,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 438557,La Liga,2023/24,9,2023-10-08T16:30:00Z,FINISHED,263,Deportivo Alavés,90,Real Betis Balompié,1,1,D,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 438559,La Liga,2023/24,9,2023-10-08T19:00:00Z,FINISHED,83,Granada CF,81,FC Barcelona,2,2,D,Estadio Nuevo Los Cármenes,Granada,Spanien,37.18817,-3.60667
 438564,La Liga,2023/24,10,2023-10-20T19:00:00Z,FINISHED,79,CA Osasuna,83,Granada CF,2,0,H,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
-438572,La Liga,2023/24,10,2023-10-21T12:00:00Z,FINISHED,92,Real Sociedad de Fútbol,89,RCD Mallorca,1,0,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438572,La Liga,2023/24,10,2023-10-21T12:00:00Z,FINISHED,92,Real Sociedad de Fútbol,89,RCD Mallorca,1,0,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438567,La Liga,2023/24,10,2023-10-21T14:15:00Z,FINISHED,82,Getafe CF,90,Real Betis Balompié,1,1,D,Coliseum,Getafe,Spanien,40.30571,-3.73295
 438569,La Liga,2023/24,10,2023-10-21T16:30:00Z,FINISHED,559,Sevilla FC,86,Real Madrid CF,1,1,D,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 438565,La Liga,2023/24,10,2023-10-21T19:00:00Z,FINISHED,558,RC Celta de Vigo,78,Club Atlético de Madrid,0,3,A,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 438573,La Liga,2023/24,10,2023-10-22T12:00:00Z,FINISHED,275,UD Las Palmas,87,Rayo Vallecano de Madrid,0,1,A,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 438568,La Liga,2023/24,10,2023-10-22T14:15:00Z,FINISHED,298,Girona FC,267,UD Almería,5,2,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
-438571,La Liga,2023/24,10,2023-10-22T16:30:00Z,FINISHED,94,Villarreal CF,263,Deportivo Alavés,1,1,D,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438571,La Liga,2023/24,10,2023-10-22T16:30:00Z,FINISHED,94,Villarreal CF,263,Deportivo Alavés,1,1,D,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438566,La Liga,2023/24,10,2023-10-22T19:00:00Z,FINISHED,81,FC Barcelona,77,Athletic Club,1,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 438570,La Liga,2023/24,10,2023-10-23T19:00:00Z,FINISHED,95,Valencia CF,264,Cádiz CF,2,0,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 438579,La Liga,2023/24,11,2023-10-27T19:00:00Z,FINISHED,298,Girona FC,558,RC Celta de Vigo,1,0,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 438583,La Liga,2023/24,11,2023-10-28T12:00:00Z,FINISHED,267,UD Almería,275,UD Las Palmas,1,2,A,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
 438577,La Liga,2023/24,11,2023-10-28T14:15:00Z,FINISHED,81,FC Barcelona,86,Real Madrid CF,1,2,A,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
-438582,La Liga,2023/24,11,2023-10-28T16:30:00Z,FINISHED,89,RCD Mallorca,82,Getafe CF,0,0,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438582,La Liga,2023/24,11,2023-10-28T16:30:00Z,FINISHED,89,RCD Mallorca,82,Getafe CF,0,0,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438578,La Liga,2023/24,11,2023-10-28T19:00:00Z,FINISHED,264,Cádiz CF,559,Sevilla FC,2,2,D,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
 438576,La Liga,2023/24,11,2023-10-29T13:00:00Z,FINISHED,90,Real Betis Balompié,79,CA Osasuna,2,1,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 438581,La Liga,2023/24,11,2023-10-29T15:15:00Z,FINISHED,87,Rayo Vallecano de Madrid,92,Real Sociedad de Fútbol,2,2,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
@@ -2170,10 +2170,10 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438585,La Liga,2023/24,12,2023-11-04T13:00:00Z,FINISHED,79,CA Osasuna,298,Girona FC,2,4,A,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 438584,La Liga,2023/24,12,2023-11-04T15:15:00Z,FINISHED,90,Real Betis Balompié,89,RCD Mallorca,2,0,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 438586,La Liga,2023/24,12,2023-11-04T17:30:00Z,FINISHED,558,RC Celta de Vigo,559,Sevilla FC,1,1,D,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
-438592,La Liga,2023/24,12,2023-11-04T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,81,FC Barcelona,0,1,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438592,La Liga,2023/24,12,2023-11-04T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,81,FC Barcelona,0,1,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438587,La Liga,2023/24,12,2023-11-05T13:00:00Z,FINISHED,263,Deportivo Alavés,267,UD Almería,1,0,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 438589,La Liga,2023/24,12,2023-11-05T15:15:00Z,FINISHED,95,Valencia CF,83,Granada CF,1,0,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
-438590,La Liga,2023/24,12,2023-11-05T17:30:00Z,FINISHED,94,Villarreal CF,77,Athletic Club,2,3,A,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438590,La Liga,2023/24,12,2023-11-05T17:30:00Z,FINISHED,94,Villarreal CF,77,Athletic Club,2,3,A,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438591,La Liga,2023/24,12,2023-11-05T20:00:00Z,FINISHED,86,Real Madrid CF,87,Rayo Vallecano de Madrid,0,0,D,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 438588,La Liga,2023/24,12,2023-11-06T20:00:00Z,FINISHED,82,Getafe CF,264,Cádiz CF,1,0,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
 438594,La Liga,2023/24,13,2023-11-10T20:00:00Z,FINISHED,77,Athletic Club,558,RC Celta de Vigo,4,3,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
@@ -2190,18 +2190,18 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438610,La Liga,2023/24,14,2023-11-25T15:15:00Z,FINISHED,95,Valencia CF,558,RC Celta de Vigo,0,0,D,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 438608,La Liga,2023/24,14,2023-11-25T17:30:00Z,FINISHED,82,Getafe CF,267,UD Almería,2,1,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
 438604,La Liga,2023/24,14,2023-11-25T20:00:00Z,FINISHED,78,Club Atlético de Madrid,89,RCD Mallorca,1,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
-438611,La Liga,2023/24,14,2023-11-26T13:00:00Z,FINISHED,94,Villarreal CF,79,CA Osasuna,3,1,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
-438613,La Liga,2023/24,14,2023-11-26T15:15:00Z,FINISHED,92,Real Sociedad de Fútbol,559,Sevilla FC,2,1,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438611,La Liga,2023/24,14,2023-11-26T13:00:00Z,FINISHED,94,Villarreal CF,79,CA Osasuna,3,1,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
+438613,La Liga,2023/24,14,2023-11-26T15:15:00Z,FINISHED,92,Real Sociedad de Fútbol,559,Sevilla FC,2,1,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438607,La Liga,2023/24,14,2023-11-26T17:30:00Z,FINISHED,264,Cádiz CF,86,Real Madrid CF,0,3,A,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
 438605,La Liga,2023/24,14,2023-11-26T20:00:00Z,FINISHED,90,Real Betis Balompié,275,UD Las Palmas,1,0,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 438609,La Liga,2023/24,14,2023-11-27T20:00:00Z,FINISHED,298,Girona FC,77,Athletic Club,1,1,D,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
-438601,La Liga,2023/24,13,2023-11-29T20:00:00Z,FINISHED,89,RCD Mallorca,264,Cádiz CF,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438601,La Liga,2023/24,13,2023-11-29T20:00:00Z,FINISHED,89,RCD Mallorca,264,Cádiz CF,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438623,La Liga,2023/24,15,2023-12-01T20:00:00Z,FINISHED,275,UD Las Palmas,82,Getafe CF,2,0,H,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 438618,La Liga,2023/24,15,2023-12-02T13:00:00Z,FINISHED,298,Girona FC,95,Valencia CF,2,1,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 438614,La Liga,2023/24,15,2023-12-02T15:15:00Z,FINISHED,77,Athletic Club,87,Rayo Vallecano de Madrid,4,0,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 438621,La Liga,2023/24,15,2023-12-02T17:30:00Z,FINISHED,86,Real Madrid CF,83,Granada CF,2,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 438615,La Liga,2023/24,15,2023-12-02T20:00:00Z,FINISHED,79,CA Osasuna,92,Real Sociedad de Fútbol,1,1,D,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
-438620,La Liga,2023/24,15,2023-12-03T13:00:00Z,FINISHED,89,RCD Mallorca,263,Deportivo Alavés,0,0,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438620,La Liga,2023/24,15,2023-12-03T13:00:00Z,FINISHED,89,RCD Mallorca,263,Deportivo Alavés,0,0,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438622,La Liga,2023/24,15,2023-12-03T15:15:00Z,FINISHED,267,UD Almería,90,Real Betis Balompié,0,0,D,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
 438619,La Liga,2023/24,15,2023-12-03T17:30:00Z,FINISHED,559,Sevilla FC,94,Villarreal CF,1,1,D,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 438617,La Liga,2023/24,15,2023-12-03T20:00:00Z,FINISHED,81,FC Barcelona,78,Club Atlético de Madrid,1,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
@@ -2209,8 +2209,8 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438629,La Liga,2023/24,16,2023-12-08T20:00:00Z,FINISHED,82,Getafe CF,95,Valencia CF,1,0,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
 438626,La Liga,2023/24,16,2023-12-09T13:00:00Z,FINISHED,263,Deportivo Alavés,275,UD Las Palmas,0,1,A,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 438625,La Liga,2023/24,16,2023-12-09T15:15:00Z,FINISHED,90,Real Betis Balompié,86,Real Madrid CF,1,1,D,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
-438631,La Liga,2023/24,16,2023-12-09T17:30:00Z,FINISHED,94,Villarreal CF,92,Real Sociedad de Fútbol,0,3,A,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
-438633,La Liga,2023/24,16,2023-12-09T20:00:00Z,FINISHED,89,RCD Mallorca,559,Sevilla FC,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438631,La Liga,2023/24,16,2023-12-09T17:30:00Z,FINISHED,94,Villarreal CF,92,Real Sociedad de Fútbol,0,3,A,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
+438633,La Liga,2023/24,16,2023-12-09T20:00:00Z,FINISHED,89,RCD Mallorca,559,Sevilla FC,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438624,La Liga,2023/24,16,2023-12-10T13:00:00Z,FINISHED,78,Club Atlético de Madrid,267,UD Almería,2,1,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 438628,La Liga,2023/24,16,2023-12-10T17:30:00Z,FINISHED,264,Cádiz CF,79,CA Osasuna,1,1,D,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
 438627,La Liga,2023/24,16,2023-12-10T20:00:00Z,FINISHED,81,FC Barcelona,298,Girona FC,2,4,A,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
@@ -2222,7 +2222,7 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438638,La Liga,2023/24,17,2023-12-16T17:30:00Z,FINISHED,559,Sevilla FC,82,Getafe CF,0,3,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 438639,La Liga,2023/24,17,2023-12-16T20:00:00Z,FINISHED,95,Valencia CF,81,FC Barcelona,1,1,D,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 438642,La Liga,2023/24,17,2023-12-17T13:00:00Z,FINISHED,267,UD Almería,89,RCD Mallorca,0,0,D,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
-438641,La Liga,2023/24,17,2023-12-17T15:15:00Z,FINISHED,92,Real Sociedad de Fútbol,90,Real Betis Balompié,0,0,D,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438641,La Liga,2023/24,17,2023-12-17T15:15:00Z,FINISHED,92,Real Sociedad de Fútbol,90,Real Betis Balompié,0,0,D,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438643,La Liga,2023/24,17,2023-12-17T17:30:00Z,FINISHED,275,UD Las Palmas,264,Cádiz CF,1,1,D,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 438640,La Liga,2023/24,17,2023-12-17T20:00:00Z,FINISHED,86,Real Madrid CF,94,Villarreal CF,4,1,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 438637,La Liga,2023/24,17,2023-12-18T20:00:00Z,FINISHED,298,Girona FC,263,Deportivo Alavés,3,0,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
@@ -2231,14 +2231,14 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438650,La Liga,2023/24,18,2023-12-19T20:30:00Z,FINISHED,83,Granada CF,559,Sevilla FC,0,3,A,Estadio Nuevo Los Cármenes,Granada,Spanien,37.18817,-3.60667
 438648,La Liga,2023/24,18,2023-12-20T18:00:00Z,FINISHED,81,FC Barcelona,267,UD Almería,3,2,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 438644,La Liga,2023/24,18,2023-12-20T20:30:00Z,FINISHED,77,Athletic Club,275,UD Las Palmas,1,0,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
-438651,La Liga,2023/24,18,2023-12-20T20:30:00Z,FINISHED,94,Villarreal CF,558,RC Celta de Vigo,3,2,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438651,La Liga,2023/24,18,2023-12-20T20:30:00Z,FINISHED,94,Villarreal CF,558,RC Celta de Vigo,3,2,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438646,La Liga,2023/24,18,2023-12-21T18:00:00Z,FINISHED,90,Real Betis Balompié,298,Girona FC,1,1,D,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 438649,La Liga,2023/24,18,2023-12-21T18:00:00Z,FINISHED,264,Cádiz CF,92,Real Sociedad de Fútbol,0,0,D,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
 438647,La Liga,2023/24,18,2023-12-21T20:30:00Z,FINISHED,263,Deportivo Alavés,86,Real Madrid CF,0,1,A,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
-438653,La Liga,2023/24,18,2023-12-21T20:30:00Z,FINISHED,89,RCD Mallorca,79,CA Osasuna,3,2,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438653,La Liga,2023/24,18,2023-12-21T20:30:00Z,FINISHED,89,RCD Mallorca,79,CA Osasuna,3,2,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438504,La Liga,2023/24,4,2023-12-23T15:15:00Z,FINISHED,78,Club Atlético de Madrid,559,Sevilla FC,1,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 438656,La Liga,2023/24,19,2024-01-02T16:00:00Z,FINISHED,82,Getafe CF,87,Rayo Vallecano de Madrid,0,2,A,Coliseum,Getafe,Spanien,40.30571,-3.73295
-438662,La Liga,2023/24,19,2024-01-02T18:15:00Z,FINISHED,92,Real Sociedad de Fútbol,263,Deportivo Alavés,1,1,D,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438662,La Liga,2023/24,19,2024-01-02T18:15:00Z,FINISHED,92,Real Sociedad de Fútbol,263,Deportivo Alavés,1,1,D,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438660,La Liga,2023/24,19,2024-01-02T20:30:00Z,FINISHED,95,Valencia CF,94,Villarreal CF,3,1,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 438658,La Liga,2023/24,19,2024-01-03T16:00:00Z,FINISHED,83,Granada CF,264,Cádiz CF,2,0,H,Estadio Nuevo Los Cármenes,Granada,Spanien,37.18817,-3.60667
 438655,La Liga,2023/24,19,2024-01-03T18:15:00Z,FINISHED,558,RC Celta de Vigo,90,Real Betis Balompié,2,1,H,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
@@ -2249,14 +2249,14 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438663,La Liga,2023/24,19,2024-01-04T20:30:00Z,FINISHED,275,UD Las Palmas,81,FC Barcelona,1,2,A,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 438670,La Liga,2023/24,20,2024-01-12T20:00:00Z,FINISHED,559,Sevilla FC,263,Deportivo Alavés,2,3,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 438673,La Liga,2023/24,20,2024-01-13T13:00:00Z,FINISHED,275,UD Las Palmas,94,Villarreal CF,3,0,H,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
-438671,La Liga,2023/24,20,2024-01-13T15:15:00Z,FINISHED,89,RCD Mallorca,558,RC Celta de Vigo,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438671,La Liga,2023/24,20,2024-01-13T15:15:00Z,FINISHED,89,RCD Mallorca,558,RC Celta de Vigo,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438664,La Liga,2023/24,20,2024-01-13T17:30:00Z,FINISHED,77,Athletic Club,92,Real Sociedad de Fútbol,2,1,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 438666,La Liga,2023/24,20,2024-01-13T20:00:00Z,FINISHED,90,Real Betis Balompié,83,Granada CF,1,0,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 438672,La Liga,2023/24,20,2024-01-14T13:00:00Z,FINISHED,267,UD Almería,298,Girona FC,0,0,D,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
 438668,La Liga,2023/24,20,2024-01-14T15:15:00Z,FINISHED,264,Cádiz CF,95,Valencia CF,1,4,A,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
 438677,La Liga,2023/24,21,2024-01-19T20:00:00Z,FINISHED,263,Deportivo Alavés,264,Cádiz CF,1,0,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 438682,La Liga,2023/24,21,2024-01-20T13:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,275,UD Las Palmas,0,2,A,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
-438681,La Liga,2023/24,21,2024-01-20T15:15:00Z,FINISHED,94,Villarreal CF,89,RCD Mallorca,1,1,D,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438681,La Liga,2023/24,21,2024-01-20T15:15:00Z,FINISHED,94,Villarreal CF,89,RCD Mallorca,1,1,D,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438680,La Liga,2023/24,21,2024-01-20T17:30:00Z,FINISHED,95,Valencia CF,77,Athletic Club,1,0,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 438676,La Liga,2023/24,21,2024-01-20T20:00:00Z,FINISHED,558,RC Celta de Vigo,92,Real Sociedad de Fútbol,0,1,A,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 438675,La Liga,2023/24,21,2024-01-21T13:00:00Z,FINISHED,79,CA Osasuna,82,Getafe CF,3,2,H,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
@@ -2265,10 +2265,10 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438678,La Liga,2023/24,21,2024-01-21T20:00:00Z,FINISHED,298,Girona FC,559,Sevilla FC,5,1,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 438679,La Liga,2023/24,21,2024-01-22T20:00:00Z,FINISHED,83,Granada CF,78,Club Atlético de Madrid,0,1,A,Estadio Nuevo Los Cármenes,Granada,Spanien,37.18817,-3.60667
 438692,La Liga,2023/24,22,2024-01-26T20:00:00Z,FINISHED,267,UD Almería,263,Deportivo Alavés,0,3,A,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
-438691,La Liga,2023/24,22,2024-01-27T13:00:00Z,FINISHED,92,Real Sociedad de Fútbol,87,Rayo Vallecano de Madrid,0,0,D,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438691,La Liga,2023/24,22,2024-01-27T13:00:00Z,FINISHED,92,Real Sociedad de Fútbol,87,Rayo Vallecano de Madrid,0,0,D,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438693,La Liga,2023/24,22,2024-01-27T15:15:00Z,FINISHED,275,UD Las Palmas,86,Real Madrid CF,1,2,A,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 438686,La Liga,2023/24,22,2024-01-27T17:30:00Z,FINISHED,81,FC Barcelona,94,Villarreal CF,3,5,A,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
-438690,La Liga,2023/24,22,2024-01-27T20:00:00Z,FINISHED,89,RCD Mallorca,90,Real Betis Balompié,0,1,A,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438690,La Liga,2023/24,22,2024-01-27T20:00:00Z,FINISHED,89,RCD Mallorca,90,Real Betis Balompié,0,1,A,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438685,La Liga,2023/24,22,2024-01-28T13:00:00Z,FINISHED,558,RC Celta de Vigo,298,Girona FC,0,1,A,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 438687,La Liga,2023/24,22,2024-01-28T15:15:00Z,FINISHED,264,Cádiz CF,77,Athletic Club,0,0,D,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
 438689,La Liga,2023/24,22,2024-01-28T17:30:00Z,FINISHED,559,Sevilla FC,79,CA Osasuna,1,1,D,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
@@ -2282,32 +2282,32 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438699,La Liga,2023/24,23,2024-02-03T15:15:00Z,FINISHED,83,Granada CF,275,UD Las Palmas,1,1,D,Estadio Nuevo Los Cármenes,Granada,Spanien,37.18817,-3.60667
 438697,La Liga,2023/24,23,2024-02-03T17:30:00Z,FINISHED,263,Deportivo Alavés,81,FC Barcelona,1,3,A,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 438698,La Liga,2023/24,23,2024-02-03T20:00:00Z,FINISHED,298,Girona FC,92,Real Sociedad de Fútbol,0,0,D,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
-438701,La Liga,2023/24,23,2024-02-04T13:00:00Z,FINISHED,94,Villarreal CF,264,Cádiz CF,0,0,D,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438701,La Liga,2023/24,23,2024-02-04T13:00:00Z,FINISHED,94,Villarreal CF,264,Cádiz CF,0,0,D,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438696,La Liga,2023/24,23,2024-02-04T15:15:00Z,FINISHED,79,CA Osasuna,558,RC Celta de Vigo,0,3,A,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 438695,La Liga,2023/24,23,2024-02-04T17:30:00Z,FINISHED,90,Real Betis Balompié,82,Getafe CF,1,1,D,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 438703,La Liga,2023/24,23,2024-02-04T20:00:00Z,FINISHED,86,Real Madrid CF,78,Club Atlético de Madrid,1,1,D,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 438702,La Liga,2023/24,23,2024-02-05T20:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,559,Sevilla FC,1,2,A,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 438706,La Liga,2023/24,24,2024-02-09T20:00:00Z,FINISHED,264,Cádiz CF,90,Real Betis Balompié,0,2,A,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
 438704,La Liga,2023/24,24,2024-02-10T13:00:00Z,FINISHED,263,Deportivo Alavés,94,Villarreal CF,1,1,D,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
-438711,La Liga,2023/24,24,2024-02-10T15:15:00Z,FINISHED,92,Real Sociedad de Fútbol,79,CA Osasuna,0,1,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438711,La Liga,2023/24,24,2024-02-10T15:15:00Z,FINISHED,92,Real Sociedad de Fútbol,79,CA Osasuna,0,1,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438710,La Liga,2023/24,24,2024-02-10T17:30:00Z,FINISHED,86,Real Madrid CF,298,Girona FC,4,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 438713,La Liga,2023/24,24,2024-02-10T20:00:00Z,FINISHED,275,UD Las Palmas,95,Valencia CF,2,0,H,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 438707,La Liga,2023/24,24,2024-02-11T13:00:00Z,FINISHED,82,Getafe CF,558,RC Celta de Vigo,3,2,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
-438709,La Liga,2023/24,24,2024-02-11T15:15:00Z,FINISHED,89,RCD Mallorca,87,Rayo Vallecano de Madrid,2,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438709,La Liga,2023/24,24,2024-02-11T15:15:00Z,FINISHED,89,RCD Mallorca,87,Rayo Vallecano de Madrid,2,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438708,La Liga,2023/24,24,2024-02-11T17:30:00Z,FINISHED,559,Sevilla FC,78,Club Atlético de Madrid,1,0,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 438705,La Liga,2023/24,24,2024-02-11T20:00:00Z,FINISHED,81,FC Barcelona,83,Granada CF,3,3,D,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 438712,La Liga,2023/24,24,2024-02-12T20:00:00Z,FINISHED,267,UD Almería,77,Athletic Club,0,0,D,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
-438721,La Liga,2023/24,25,2024-02-16T20:00:00Z,FINISHED,94,Villarreal CF,82,Getafe CF,1,1,D,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438721,La Liga,2023/24,25,2024-02-16T20:00:00Z,FINISHED,94,Villarreal CF,82,Getafe CF,1,1,D,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438715,La Liga,2023/24,25,2024-02-17T13:00:00Z,FINISHED,78,Club Atlético de Madrid,275,UD Las Palmas,5,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 438717,La Liga,2023/24,25,2024-02-17T15:15:00Z,FINISHED,79,CA Osasuna,264,Cádiz CF,2,0,H,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 438718,La Liga,2023/24,25,2024-02-17T17:30:00Z,FINISHED,558,RC Celta de Vigo,81,FC Barcelona,1,2,A,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 438720,La Liga,2023/24,25,2024-02-17T20:00:00Z,FINISHED,95,Valencia CF,559,Sevilla FC,0,0,D,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 438722,La Liga,2023/24,25,2024-02-18T13:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,86,Real Madrid CF,1,1,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 438719,La Liga,2023/24,25,2024-02-18T15:15:00Z,FINISHED,83,Granada CF,267,UD Almería,1,1,D,Estadio Nuevo Los Cármenes,Granada,Spanien,37.18817,-3.60667
-438723,La Liga,2023/24,25,2024-02-18T17:30:00Z,FINISHED,89,RCD Mallorca,92,Real Sociedad de Fútbol,1,2,A,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438723,La Liga,2023/24,25,2024-02-18T17:30:00Z,FINISHED,89,RCD Mallorca,92,Real Sociedad de Fútbol,1,2,A,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438716,La Liga,2023/24,25,2024-02-18T20:00:00Z,FINISHED,90,Real Betis Balompié,263,Deportivo Alavés,0,0,D,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 438714,La Liga,2023/24,25,2024-02-19T20:00:00Z,FINISHED,77,Athletic Club,298,Girona FC,3,2,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
-438731,La Liga,2023/24,26,2024-02-23T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,94,Villarreal CF,1,3,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438731,La Liga,2023/24,26,2024-02-23T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,94,Villarreal CF,1,3,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438726,La Liga,2023/24,26,2024-02-24T15:15:00Z,FINISHED,81,FC Barcelona,82,Getafe CF,4,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 438725,La Liga,2023/24,26,2024-02-24T17:30:00Z,FINISHED,263,Deportivo Alavés,89,RCD Mallorca,1,1,D,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 438732,La Liga,2023/24,26,2024-02-24T20:00:00Z,FINISHED,267,UD Almería,78,Club Atlético de Madrid,2,2,D,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
@@ -2321,9 +2321,9 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438742,La Liga,2023/24,27,2024-03-02T15:15:00Z,FINISHED,87,Rayo Vallecano de Madrid,264,Cádiz CF,1,1,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 438738,La Liga,2023/24,27,2024-03-02T17:30:00Z,FINISHED,82,Getafe CF,275,UD Las Palmas,3,3,D,Coliseum,Getafe,Spanien,40.30571,-3.73295
 438740,La Liga,2023/24,27,2024-03-02T20:00:00Z,FINISHED,95,Valencia CF,86,Real Madrid CF,2,2,D,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
-438741,La Liga,2023/24,27,2024-03-03T13:00:00Z,FINISHED,94,Villarreal CF,83,Granada CF,5,1,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438741,La Liga,2023/24,27,2024-03-03T13:00:00Z,FINISHED,94,Villarreal CF,83,Granada CF,5,1,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438735,La Liga,2023/24,27,2024-03-03T15:15:00Z,FINISHED,78,Club Atlético de Madrid,90,Real Betis Balompié,2,1,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
-438743,La Liga,2023/24,27,2024-03-03T17:30:00Z,FINISHED,89,RCD Mallorca,298,Girona FC,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438743,La Liga,2023/24,27,2024-03-03T17:30:00Z,FINISHED,89,RCD Mallorca,298,Girona FC,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438734,La Liga,2023/24,27,2024-03-03T20:00:00Z,FINISHED,77,Athletic Club,81,FC Barcelona,0,0,D,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 438736,La Liga,2023/24,27,2024-03-04T20:00:00Z,FINISHED,79,CA Osasuna,263,Deportivo Alavés,1,0,H,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 438746,La Liga,2023/24,28,2024-03-08T20:00:00Z,FINISHED,81,FC Barcelona,89,RCD Mallorca,1,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
@@ -2336,13 +2336,13 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438751,La Liga,2023/24,28,2024-03-10T17:30:00Z,FINISHED,86,Real Madrid CF,558,RC Celta de Vigo,4,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 438744,La Liga,2023/24,28,2024-03-10T20:00:00Z,FINISHED,90,Real Betis Balompié,94,Villarreal CF,2,3,A,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 438752,La Liga,2023/24,28,2024-03-11T20:00:00Z,FINISHED,267,UD Almería,559,Sevilla FC,2,2,D,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
-438762,La Liga,2023/24,29,2024-03-15T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,264,Cádiz CF,2,0,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
-438761,La Liga,2023/24,29,2024-03-16T13:00:00Z,FINISHED,89,RCD Mallorca,83,Granada CF,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438762,La Liga,2023/24,29,2024-03-15T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,264,Cádiz CF,2,0,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
+438761,La Liga,2023/24,29,2024-03-16T13:00:00Z,FINISHED,89,RCD Mallorca,83,Granada CF,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438756,La Liga,2023/24,29,2024-03-16T15:15:00Z,FINISHED,79,CA Osasuna,86,Real Madrid CF,2,4,A,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 438757,La Liga,2023/24,29,2024-03-16T17:30:00Z,FINISHED,82,Getafe CF,298,Girona FC,1,0,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
 438754,La Liga,2023/24,29,2024-03-16T20:00:00Z,FINISHED,77,Athletic Club,263,Deportivo Alavés,2,0,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 438758,La Liga,2023/24,29,2024-03-17T13:00:00Z,FINISHED,559,Sevilla FC,558,RC Celta de Vigo,1,2,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
-438759,La Liga,2023/24,29,2024-03-17T15:15:00Z,FINISHED,94,Villarreal CF,95,Valencia CF,1,0,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438759,La Liga,2023/24,29,2024-03-17T15:15:00Z,FINISHED,94,Villarreal CF,95,Valencia CF,1,0,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438763,La Liga,2023/24,29,2024-03-17T15:15:00Z,FINISHED,275,UD Las Palmas,267,UD Almería,0,1,A,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 438760,La Liga,2023/24,29,2024-03-17T17:30:00Z,FINISHED,87,Rayo Vallecano de Madrid,90,Real Betis Balompié,2,0,H,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 438755,La Liga,2023/24,29,2024-03-17T20:00:00Z,FINISHED,78,Club Atlético de Madrid,81,FC Barcelona,0,3,A,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
@@ -2355,17 +2355,17 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438769,La Liga,2023/24,30,2024-03-31T14:15:00Z,FINISHED,298,Girona FC,90,Real Betis Balompié,3,2,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 438765,La Liga,2023/24,30,2024-03-31T16:30:00Z,FINISHED,263,Deportivo Alavés,92,Real Sociedad de Fútbol,0,1,A,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 438772,La Liga,2023/24,30,2024-03-31T19:00:00Z,FINISHED,86,Real Madrid CF,77,Athletic Club,2,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
-438771,La Liga,2023/24,30,2024-04-01T19:00:00Z,FINISHED,94,Villarreal CF,78,Club Atlético de Madrid,1,2,A,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438771,La Liga,2023/24,30,2024-04-01T19:00:00Z,FINISHED,94,Villarreal CF,78,Club Atlético de Madrid,1,2,A,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438729,La Liga,2023/24,26,2024-04-04T18:00:00Z,FINISHED,83,Granada CF,95,Valencia CF,0,1,A,Estadio Nuevo Los Cármenes,Granada,Spanien,37.18817,-3.60667
 438776,La Liga,2023/24,31,2024-04-12T19:00:00Z,FINISHED,90,Real Betis Balompié,558,RC Celta de Vigo,2,1,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 438775,La Liga,2023/24,31,2024-04-13T12:00:00Z,FINISHED,78,Club Atlético de Madrid,298,Girona FC,3,1,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 438780,La Liga,2023/24,31,2024-04-13T14:15:00Z,FINISHED,87,Rayo Vallecano de Madrid,82,Getafe CF,0,0,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
-438781,La Liga,2023/24,31,2024-04-13T16:30:00Z,FINISHED,89,RCD Mallorca,86,Real Madrid CF,0,1,A,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438781,La Liga,2023/24,31,2024-04-13T16:30:00Z,FINISHED,89,RCD Mallorca,86,Real Madrid CF,0,1,A,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438778,La Liga,2023/24,31,2024-04-13T19:00:00Z,FINISHED,264,Cádiz CF,81,FC Barcelona,0,1,A,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
 438783,La Liga,2023/24,31,2024-04-14T12:00:00Z,FINISHED,275,UD Las Palmas,559,Sevilla FC,0,2,A,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 438779,La Liga,2023/24,31,2024-04-14T14:15:00Z,FINISHED,83,Granada CF,263,Deportivo Alavés,2,0,H,Estadio Nuevo Los Cármenes,Granada,Spanien,37.18817,-3.60667
 438774,La Liga,2023/24,31,2024-04-14T16:30:00Z,FINISHED,77,Athletic Club,94,Villarreal CF,1,1,D,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
-438782,La Liga,2023/24,31,2024-04-14T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,267,UD Almería,2,2,D,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438782,La Liga,2023/24,31,2024-04-14T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,267,UD Almería,2,2,D,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438777,La Liga,2023/24,31,2024-04-15T19:00:00Z,FINISHED,79,CA Osasuna,95,Valencia CF,0,1,A,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 438784,La Liga,2023/24,32,2024-04-19T19:00:00Z,FINISHED,77,Athletic Club,83,Granada CF,1,1,D,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 438785,La Liga,2023/24,32,2024-04-20T12:00:00Z,FINISHED,558,RC Celta de Vigo,275,UD Las Palmas,4,1,H,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
@@ -2377,29 +2377,29 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438786,La Liga,2023/24,32,2024-04-21T16:30:00Z,FINISHED,263,Deportivo Alavés,78,Club Atlético de Madrid,2,0,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 438792,La Liga,2023/24,32,2024-04-21T19:00:00Z,FINISHED,86,Real Madrid CF,81,FC Barcelona,3,2,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 438789,La Liga,2023/24,32,2024-04-22T19:00:00Z,FINISHED,559,Sevilla FC,89,RCD Mallorca,2,1,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
-438801,La Liga,2023/24,33,2024-04-26T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,86,Real Madrid CF,0,1,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438801,La Liga,2023/24,33,2024-04-26T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,86,Real Madrid CF,0,1,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438803,La Liga,2023/24,33,2024-04-27T12:00:00Z,FINISHED,275,UD Las Palmas,298,Girona FC,0,2,A,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 438802,La Liga,2023/24,33,2024-04-27T14:15:00Z,FINISHED,267,UD Almería,82,Getafe CF,1,3,A,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
 438796,La Liga,2023/24,33,2024-04-27T16:30:00Z,FINISHED,263,Deportivo Alavés,558,RC Celta de Vigo,3,0,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 438794,La Liga,2023/24,33,2024-04-27T19:00:00Z,FINISHED,78,Club Atlético de Madrid,77,Athletic Club,3,1,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 438798,La Liga,2023/24,33,2024-04-28T12:00:00Z,FINISHED,264,Cádiz CF,89,RCD Mallorca,1,1,D,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
 438799,La Liga,2023/24,33,2024-04-28T14:15:00Z,FINISHED,83,Granada CF,79,CA Osasuna,3,0,H,Estadio Nuevo Los Cármenes,Granada,Spanien,37.18817,-3.60667
-438800,La Liga,2023/24,33,2024-04-28T16:30:00Z,FINISHED,94,Villarreal CF,87,Rayo Vallecano de Madrid,3,0,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438800,La Liga,2023/24,33,2024-04-28T16:30:00Z,FINISHED,94,Villarreal CF,87,Rayo Vallecano de Madrid,3,0,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438795,La Liga,2023/24,33,2024-04-28T19:00:00Z,FINISHED,90,Real Betis Balompié,559,Sevilla FC,1,1,D,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 438797,La Liga,2023/24,33,2024-04-29T19:00:00Z,FINISHED,81,FC Barcelona,95,Valencia CF,4,2,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 438806,La Liga,2023/24,34,2024-05-03T19:00:00Z,FINISHED,82,Getafe CF,77,Athletic Club,0,2,A,Coliseum,Getafe,Spanien,40.30571,-3.73295
-438813,La Liga,2023/24,34,2024-05-04T12:00:00Z,FINISHED,92,Real Sociedad de Fútbol,275,UD Las Palmas,2,0,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438813,La Liga,2023/24,34,2024-05-04T12:00:00Z,FINISHED,92,Real Sociedad de Fútbol,275,UD Las Palmas,2,0,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438812,La Liga,2023/24,34,2024-05-04T14:15:00Z,FINISHED,86,Real Madrid CF,264,Cádiz CF,3,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 438807,La Liga,2023/24,34,2024-05-04T16:30:00Z,FINISHED,298,Girona FC,81,FC Barcelona,4,2,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
-438811,La Liga,2023/24,34,2024-05-04T19:00:00Z,FINISHED,89,RCD Mallorca,78,Club Atlético de Madrid,0,1,A,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438811,La Liga,2023/24,34,2024-05-04T19:00:00Z,FINISHED,89,RCD Mallorca,78,Club Atlético de Madrid,0,1,A,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438804,La Liga,2023/24,34,2024-05-05T12:00:00Z,FINISHED,79,CA Osasuna,90,Real Betis Balompié,0,2,A,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 438805,La Liga,2023/24,34,2024-05-05T14:15:00Z,FINISHED,558,RC Celta de Vigo,94,Villarreal CF,3,2,H,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 438809,La Liga,2023/24,34,2024-05-05T16:30:00Z,FINISHED,95,Valencia CF,263,Deportivo Alavés,0,1,A,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 438808,La Liga,2023/24,34,2024-05-05T19:00:00Z,FINISHED,559,Sevilla FC,83,Granada CF,3,0,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 438810,La Liga,2023/24,34,2024-05-05T19:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,267,UD Almería,0,1,A,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 438817,La Liga,2023/24,35,2024-05-10T19:00:00Z,FINISHED,263,Deportivo Alavés,298,Girona FC,2,2,D,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
-438823,La Liga,2023/24,35,2024-05-11T12:00:00Z,FINISHED,89,RCD Mallorca,275,UD Las Palmas,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
-438822,La Liga,2023/24,35,2024-05-11T14:15:00Z,FINISHED,94,Villarreal CF,559,Sevilla FC,3,2,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+438823,La Liga,2023/24,35,2024-05-11T12:00:00Z,FINISHED,89,RCD Mallorca,275,UD Las Palmas,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
+438822,La Liga,2023/24,35,2024-05-11T14:15:00Z,FINISHED,94,Villarreal CF,559,Sevilla FC,3,2,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 438820,La Liga,2023/24,35,2024-05-11T16:30:00Z,FINISHED,83,Granada CF,86,Real Madrid CF,0,4,A,Estadio Nuevo Los Cármenes,Granada,Spanien,37.18817,-3.60667
 438814,La Liga,2023/24,35,2024-05-11T19:00:00Z,FINISHED,77,Athletic Club,79,CA Osasuna,2,2,D,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 438819,La Liga,2023/24,35,2024-05-12T12:00:00Z,FINISHED,264,Cádiz CF,82,Getafe CF,1,0,H,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
@@ -2416,7 +2416,7 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438826,La Liga,2023/24,36,2024-05-15T20:00:00Z,FINISHED,82,Getafe CF,78,Club Atlético de Madrid,0,3,A,Coliseum,Getafe,Spanien,40.30571,-3.73295
 438833,La Liga,2023/24,36,2024-05-16T17:30:00Z,FINISHED,275,UD Las Palmas,90,Real Betis Balompié,2,2,D,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 438832,La Liga,2023/24,36,2024-05-16T19:30:00Z,FINISHED,267,UD Almería,81,FC Barcelona,0,2,A,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
-438831,La Liga,2023/24,36,2024-05-16T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,95,Valencia CF,1,0,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438831,La Liga,2023/24,36,2024-05-16T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,95,Valencia CF,1,0,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438837,La Liga,2023/24,37,2024-05-18T19:00:00Z,FINISHED,263,Deportivo Alavés,82,Getafe CF,1,0,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 438834,La Liga,2023/24,37,2024-05-19T17:00:00Z,FINISHED,77,Athletic Club,559,Sevilla FC,2,0,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 438835,La Liga,2023/24,37,2024-05-19T17:00:00Z,FINISHED,78,Club Atlético de Madrid,79,CA Osasuna,1,4,A,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
@@ -2425,11 +2425,11 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 438839,La Liga,2023/24,37,2024-05-19T17:00:00Z,FINISHED,264,Cádiz CF,275,UD Las Palmas,0,0,D,Estadio Ramón de Carranza,Cádiz,Spanien,36.52672,-6.2891
 438840,La Liga,2023/24,37,2024-05-19T17:00:00Z,FINISHED,83,Granada CF,558,RC Celta de Vigo,1,2,A,Estadio Nuevo Los Cármenes,Granada,Spanien,37.18817,-3.60667
 438841,La Liga,2023/24,37,2024-05-19T17:00:00Z,FINISHED,95,Valencia CF,298,Girona FC,1,3,A,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
-438842,La Liga,2023/24,37,2024-05-19T17:00:00Z,FINISHED,94,Villarreal CF,86,Real Madrid CF,4,4,D,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
-438843,La Liga,2023/24,37,2024-05-19T17:00:00Z,FINISHED,89,RCD Mallorca,267,UD Almería,2,2,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+438842,La Liga,2023/24,37,2024-05-19T17:00:00Z,FINISHED,94,Villarreal CF,86,Real Madrid CF,4,4,D,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
+438843,La Liga,2023/24,37,2024-05-19T17:00:00Z,FINISHED,89,RCD Mallorca,267,UD Almería,2,2,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 438847,La Liga,2023/24,38,2024-05-24T19:00:00Z,FINISHED,298,Girona FC,83,Granada CF,7,0,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 438844,La Liga,2023/24,38,2024-05-25T12:00:00Z,FINISHED,79,CA Osasuna,94,Villarreal CF,1,1,D,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
-438851,La Liga,2023/24,38,2024-05-25T14:15:00Z,FINISHED,92,Real Sociedad de Fútbol,78,Club Atlético de Madrid,0,2,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+438851,La Liga,2023/24,38,2024-05-25T14:15:00Z,FINISHED,92,Real Sociedad de Fútbol,78,Club Atlético de Madrid,0,2,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 438849,La Liga,2023/24,38,2024-05-25T16:30:00Z,FINISHED,87,Rayo Vallecano de Madrid,77,Athletic Club,0,1,A,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 438852,La Liga,2023/24,38,2024-05-25T16:30:00Z,FINISHED,267,UD Almería,264,Cádiz CF,6,1,H,Estadio de los Juegos Mediterráneos,Almería,Spanien,36.83814,-2.45974
 438850,La Liga,2023/24,38,2024-05-25T19:00:00Z,FINISHED,86,Real Madrid CF,90,Real Betis Balompié,0,0,D,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
@@ -2443,10 +2443,10 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498621,La Liga,2024/25,1,2024-08-16T19:30:00Z,FINISHED,275,UD Las Palmas,559,Sevilla FC,2,2,D,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 498615,La Liga,2024/25,1,2024-08-17T17:00:00Z,FINISHED,79,CA Osasuna,745,CD Leganés,1,1,D,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 498617,La Liga,2024/25,1,2024-08-17T19:30:00Z,FINISHED,95,Valencia CF,81,FC Barcelona,1,2,A,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
-498620,La Liga,2024/25,1,2024-08-18T17:00:00Z,FINISHED,92,Real Sociedad de Fútbol,87,Rayo Vallecano de Madrid,1,2,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
-498619,La Liga,2024/25,1,2024-08-18T19:30:00Z,FINISHED,89,RCD Mallorca,86,Real Madrid CF,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498620,La Liga,2024/25,1,2024-08-18T17:00:00Z,FINISHED,92,Real Sociedad de Fútbol,87,Rayo Vallecano de Madrid,1,2,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
+498619,La Liga,2024/25,1,2024-08-18T19:30:00Z,FINISHED,89,RCD Mallorca,86,Real Madrid CF,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498622,La Liga,2024/25,1,2024-08-19T17:00:00Z,FINISHED,250,Real Valladolid CF,80,RCD Espanyol de Barcelona,1,0,H,Nuevo Estadio Municipal José Zorrilla,Valladolid,Spanien,41.65541,-4.72353
-498618,La Liga,2024/25,1,2024-08-19T19:30:00Z,FINISHED,94,Villarreal CF,78,Club Atlético de Madrid,2,2,D,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498618,La Liga,2024/25,1,2024-08-19T19:30:00Z,FINISHED,94,Villarreal CF,78,Club Atlético de Madrid,2,2,D,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498626,La Liga,2024/25,2,2024-08-23T17:00:00Z,FINISHED,558,RC Celta de Vigo,95,Valencia CF,3,1,H,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 498630,La Liga,2024/25,2,2024-08-23T19:30:00Z,FINISHED,559,Sevilla FC,94,Villarreal CF,1,2,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 498624,La Liga,2024/25,2,2024-08-24T15:00:00Z,FINISHED,79,CA Osasuna,89,RCD Mallorca,1,0,H,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
@@ -2457,12 +2457,12 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498625,La Liga,2024/25,2,2024-08-25T17:00:00Z,FINISHED,745,CD Leganés,275,UD Las Palmas,2,1,H,Estadio Municipal de Butarque,Leganés,Spanien,40.32718,-3.7635
 498627,La Liga,2024/25,2,2024-08-25T17:15:00Z,FINISHED,263,Deportivo Alavés,90,Real Betis Balompié,0,0,D,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 498623,La Liga,2024/25,2,2024-08-25T19:30:00Z,FINISHED,78,Club Atlético de Madrid,298,Girona FC,3,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
-498636,La Liga,2024/25,3,2024-08-26T19:30:00Z,FINISHED,94,Villarreal CF,558,RC Celta de Vigo,4,3,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
-498638,La Liga,2024/25,3,2024-08-27T17:00:00Z,FINISHED,89,RCD Mallorca,559,Sevilla FC,0,0,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498636,La Liga,2024/25,3,2024-08-26T19:30:00Z,FINISHED,94,Villarreal CF,558,RC Celta de Vigo,4,3,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
+498638,La Liga,2024/25,3,2024-08-27T17:00:00Z,FINISHED,89,RCD Mallorca,559,Sevilla FC,0,0,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498637,La Liga,2024/25,3,2024-08-27T19:30:00Z,FINISHED,87,Rayo Vallecano de Madrid,81,FC Barcelona,1,2,A,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 498633,La Liga,2024/25,3,2024-08-28T17:00:00Z,FINISHED,77,Athletic Club,95,Valencia CF,1,0,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 498640,La Liga,2024/25,3,2024-08-28T17:00:00Z,FINISHED,250,Real Valladolid CF,745,CD Leganés,0,0,D,Nuevo Estadio Municipal José Zorrilla,Valladolid,Spanien,41.65541,-4.72353
-498639,La Liga,2024/25,3,2024-08-28T19:30:00Z,FINISHED,92,Real Sociedad de Fútbol,263,Deportivo Alavés,1,2,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498639,La Liga,2024/25,3,2024-08-28T19:30:00Z,FINISHED,92,Real Sociedad de Fútbol,263,Deportivo Alavés,1,2,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498642,La Liga,2024/25,3,2024-08-28T19:30:00Z,FINISHED,78,Club Atlético de Madrid,80,RCD Espanyol de Barcelona,0,0,D,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 498635,La Liga,2024/25,3,2024-08-29T17:00:00Z,FINISHED,298,Girona FC,79,CA Osasuna,4,0,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 498641,La Liga,2024/25,3,2024-08-29T19:30:00Z,FINISHED,275,UD Las Palmas,86,Real Madrid CF,1,1,D,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
@@ -2477,16 +2477,16 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498648,La Liga,2024/25,4,2024-09-01T17:15:00Z,FINISHED,82,Getafe CF,92,Real Sociedad de Fútbol,0,0,D,Coliseum,Getafe,Spanien,40.30571,-3.73295
 498651,La Liga,2024/25,4,2024-09-01T19:30:00Z,FINISHED,86,Real Madrid CF,90,Real Betis Balompié,2,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 498654,La Liga,2024/25,5,2024-09-13T19:00:00Z,FINISHED,90,Real Betis Balompié,745,CD Leganés,2,0,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
-498659,La Liga,2024/25,5,2024-09-14T12:00:00Z,FINISHED,89,RCD Mallorca,94,Villarreal CF,1,2,A,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498659,La Liga,2024/25,5,2024-09-14T12:00:00Z,FINISHED,89,RCD Mallorca,94,Villarreal CF,1,2,A,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498662,La Liga,2024/25,5,2024-09-14T14:15:00Z,FINISHED,80,RCD Espanyol de Barcelona,263,Deportivo Alavés,3,2,H,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 498657,La Liga,2024/25,5,2024-09-14T16:30:00Z,FINISHED,559,Sevilla FC,82,Getafe CF,1,0,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
-498660,La Liga,2024/25,5,2024-09-14T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,86,Real Madrid CF,0,2,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498660,La Liga,2024/25,5,2024-09-14T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,86,Real Madrid CF,0,2,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498655,La Liga,2024/25,5,2024-09-15T12:00:00Z,FINISHED,558,RC Celta de Vigo,250,Real Valladolid CF,3,1,H,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 498656,La Liga,2024/25,5,2024-09-15T14:15:00Z,FINISHED,298,Girona FC,81,FC Barcelona,1,4,A,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 498661,La Liga,2024/25,5,2024-09-15T16:30:00Z,FINISHED,275,UD Las Palmas,77,Athletic Club,2,3,A,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 498653,La Liga,2024/25,5,2024-09-15T19:00:00Z,FINISHED,78,Club Atlético de Madrid,95,Valencia CF,3,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 498658,La Liga,2024/25,5,2024-09-16T19:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,79,CA Osasuna,3,1,H,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
-498679,La Liga,2024/25,7,2024-09-17T17:00:00Z,FINISHED,89,RCD Mallorca,92,Real Sociedad de Fútbol,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498679,La Liga,2024/25,7,2024-09-17T17:00:00Z,FINISHED,89,RCD Mallorca,92,Real Sociedad de Fútbol,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498634,La Liga,2024/25,3,2024-09-18T17:00:00Z,FINISHED,90,Real Betis Balompié,82,Getafe CF,2,1,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 498673,La Liga,2024/25,7,2024-09-19T17:00:00Z,FINISHED,745,CD Leganés,77,Athletic Club,0,2,A,Estadio Municipal de Butarque,Leganés,Spanien,40.32718,-3.7635
 498666,La Liga,2024/25,6,2024-09-20T19:00:00Z,FINISHED,263,Deportivo Alavés,559,Sevilla FC,2,1,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
@@ -2496,7 +2496,7 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498672,La Liga,2024/25,6,2024-09-21T19:00:00Z,FINISHED,86,Real Madrid CF,80,RCD Espanyol de Barcelona,4,1,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 498667,La Liga,2024/25,6,2024-09-22T12:00:00Z,FINISHED,82,Getafe CF,745,CD Leganés,1,1,D,Coliseum,Getafe,Spanien,40.30571,-3.73295
 498663,La Liga,2024/25,6,2024-09-22T14:15:00Z,FINISHED,77,Athletic Club,558,RC Celta de Vigo,3,1,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
-498669,La Liga,2024/25,6,2024-09-22T16:30:00Z,FINISHED,94,Villarreal CF,81,FC Barcelona,1,5,A,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498669,La Liga,2024/25,6,2024-09-22T16:30:00Z,FINISHED,94,Villarreal CF,81,FC Barcelona,1,5,A,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498670,La Liga,2024/25,6,2024-09-22T19:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,78,Club Atlético de Madrid,1,1,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 498664,La Liga,2024/25,6,2024-09-23T19:00:00Z,FINISHED,90,Real Betis Balompié,89,RCD Mallorca,1,2,A,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 498677,La Liga,2024/25,7,2024-09-24T17:00:00Z,FINISHED,559,Sevilla FC,250,Real Valladolid CF,2,1,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
@@ -2510,13 +2510,13 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498691,La Liga,2024/25,8,2024-09-27T19:00:00Z,FINISHED,250,Real Valladolid CF,89,RCD Mallorca,1,2,A,Nuevo Estadio Municipal José Zorrilla,Valladolid,Spanien,41.65541,-4.72353
 498687,La Liga,2024/25,8,2024-09-28T12:00:00Z,FINISHED,82,Getafe CF,263,Deportivo Alavés,2,0,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
 498689,La Liga,2024/25,8,2024-09-28T14:15:00Z,FINISHED,87,Rayo Vallecano de Madrid,745,CD Leganés,1,1,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
-498690,La Liga,2024/25,8,2024-09-28T16:30:00Z,FINISHED,92,Real Sociedad de Fútbol,95,Valencia CF,3,0,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498690,La Liga,2024/25,8,2024-09-28T16:30:00Z,FINISHED,92,Real Sociedad de Fútbol,95,Valencia CF,3,0,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498685,La Liga,2024/25,8,2024-09-28T19:00:00Z,FINISHED,79,CA Osasuna,81,FC Barcelona,4,2,H,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 498686,La Liga,2024/25,8,2024-09-29T12:00:00Z,FINISHED,558,RC Celta de Vigo,298,Girona FC,1,1,D,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 498683,La Liga,2024/25,8,2024-09-29T14:15:00Z,FINISHED,77,Athletic Club,559,Sevilla FC,1,1,D,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 498692,La Liga,2024/25,8,2024-09-29T16:30:00Z,FINISHED,90,Real Betis Balompié,80,RCD Espanyol de Barcelona,1,0,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 498684,La Liga,2024/25,8,2024-09-29T19:00:00Z,FINISHED,78,Club Atlético de Madrid,86,Real Madrid CF,1,1,D,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
-498688,La Liga,2024/25,8,2024-09-30T19:00:00Z,FINISHED,94,Villarreal CF,275,UD Las Palmas,3,1,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498688,La Liga,2024/25,8,2024-09-30T19:00:00Z,FINISHED,94,Villarreal CF,275,UD Las Palmas,3,1,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498693,La Liga,2024/25,9,2024-10-04T19:00:00Z,FINISHED,745,CD Leganés,95,Valencia CF,0,0,D,Estadio Municipal de Butarque,Leganés,Spanien,40.32718,-3.7635
 498702,La Liga,2024/25,9,2024-10-05T12:00:00Z,FINISHED,80,RCD Espanyol de Barcelona,89,RCD Mallorca,2,1,H,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 498695,La Liga,2024/25,9,2024-10-05T14:15:00Z,FINISHED,82,Getafe CF,79,CA Osasuna,1,1,D,Coliseum,Getafe,Spanien,40.30571,-3.73295
@@ -2526,15 +2526,15 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498696,La Liga,2024/25,9,2024-10-06T12:00:00Z,FINISHED,298,Girona FC,77,Athletic Club,2,1,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 498694,La Liga,2024/25,9,2024-10-06T14:15:00Z,FINISHED,263,Deportivo Alavés,81,FC Barcelona,0,3,A,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 498697,La Liga,2024/25,9,2024-10-06T16:30:00Z,FINISHED,559,Sevilla FC,90,Real Betis Balompié,1,0,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
-498699,La Liga,2024/25,9,2024-10-06T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,78,Club Atlético de Madrid,1,1,D,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498699,La Liga,2024/25,9,2024-10-06T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,78,Club Atlético de Madrid,1,1,D,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498706,La Liga,2024/25,10,2024-10-18T19:00:00Z,FINISHED,263,Deportivo Alavés,250,Real Valladolid CF,2,3,A,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 498712,La Liga,2024/25,10,2024-10-19T12:00:00Z,FINISHED,77,Athletic Club,80,RCD Espanyol de Barcelona,4,1,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 498704,La Liga,2024/25,10,2024-10-19T14:15:00Z,FINISHED,79,CA Osasuna,90,Real Betis Balompié,1,2,A,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 498708,La Liga,2024/25,10,2024-10-19T16:30:00Z,FINISHED,298,Girona FC,92,Real Sociedad de Fútbol,0,1,A,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 498705,La Liga,2024/25,10,2024-10-19T19:00:00Z,FINISHED,558,RC Celta de Vigo,86,Real Madrid CF,1,2,A,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
-498711,La Liga,2024/25,10,2024-10-20T12:00:00Z,FINISHED,89,RCD Mallorca,87,Rayo Vallecano de Madrid,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498711,La Liga,2024/25,10,2024-10-20T12:00:00Z,FINISHED,89,RCD Mallorca,87,Rayo Vallecano de Madrid,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498703,La Liga,2024/25,10,2024-10-20T14:15:00Z,FINISHED,78,Club Atlético de Madrid,745,CD Leganés,3,1,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
-498710,La Liga,2024/25,10,2024-10-20T16:30:00Z,FINISHED,94,Villarreal CF,82,Getafe CF,1,1,D,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498710,La Liga,2024/25,10,2024-10-20T16:30:00Z,FINISHED,94,Villarreal CF,82,Getafe CF,1,1,D,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498707,La Liga,2024/25,10,2024-10-20T19:00:00Z,FINISHED,81,FC Barcelona,559,Sevilla FC,5,1,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 498709,La Liga,2024/25,10,2024-10-21T19:00:00Z,FINISHED,95,Valencia CF,275,UD Las Palmas,2,3,A,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 498722,La Liga,2024/25,11,2024-10-25T19:00:00Z,FINISHED,80,RCD Espanyol de Barcelona,559,Sevilla FC,0,2,A,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
@@ -2545,8 +2545,8 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498714,La Liga,2024/25,11,2024-10-27T13:00:00Z,FINISHED,745,CD Leganés,558,RC Celta de Vigo,3,0,H,Estadio Municipal de Butarque,Leganés,Spanien,40.32718,-3.7635
 498715,La Liga,2024/25,11,2024-10-27T15:15:00Z,FINISHED,82,Getafe CF,95,Valencia CF,1,1,D,Coliseum,Getafe,Spanien,40.30571,-3.73295
 498713,La Liga,2024/25,11,2024-10-27T17:30:00Z,FINISHED,90,Real Betis Balompié,78,Club Atlético de Madrid,1,0,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
-498719,La Liga,2024/25,11,2024-10-27T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,79,CA Osasuna,0,2,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
-498717,La Liga,2024/25,11,2024-10-28T20:00:00Z,FINISHED,89,RCD Mallorca,77,Athletic Club,0,0,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498719,La Liga,2024/25,11,2024-10-27T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,79,CA Osasuna,0,2,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
+498717,La Liga,2024/25,11,2024-10-28T20:00:00Z,FINISHED,89,RCD Mallorca,77,Athletic Club,0,0,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498727,La Liga,2024/25,12,2024-11-01T20:00:00Z,FINISHED,263,Deportivo Alavés,89,RCD Mallorca,1,0,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 498725,La Liga,2024/25,12,2024-11-02T13:00:00Z,FINISHED,79,CA Osasuna,250,Real Valladolid CF,1,0,H,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 498728,La Liga,2024/25,12,2024-11-02T15:15:00Z,FINISHED,298,Girona FC,745,CD Leganés,4,3,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
@@ -2557,13 +2557,13 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498726,La Liga,2024/25,12,2024-11-04T20:00:00Z,FINISHED,558,RC Celta de Vigo,82,Getafe CF,1,0,H,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 498737,La Liga,2024/25,13,2024-11-08T20:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,275,UD Las Palmas,1,3,A,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 498739,La Liga,2024/25,13,2024-11-09T13:00:00Z,FINISHED,86,Real Madrid CF,79,CA Osasuna,4,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
-498736,La Liga,2024/25,13,2024-11-09T15:15:00Z,FINISHED,94,Villarreal CF,263,Deportivo Alavés,3,0,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498736,La Liga,2024/25,13,2024-11-09T15:15:00Z,FINISHED,94,Villarreal CF,263,Deportivo Alavés,3,0,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498734,La Liga,2024/25,13,2024-11-09T20:00:00Z,FINISHED,745,CD Leganés,559,Sevilla FC,1,0,H,Estadio Municipal de Butarque,Leganés,Spanien,40.32718,-3.7635
 498733,La Liga,2024/25,13,2024-11-10T13:00:00Z,FINISHED,90,Real Betis Balompié,558,RC Celta de Vigo,2,2,D,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
-498738,La Liga,2024/25,13,2024-11-10T15:15:00Z,FINISHED,89,RCD Mallorca,78,Club Atlético de Madrid,0,1,A,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498738,La Liga,2024/25,13,2024-11-10T15:15:00Z,FINISHED,89,RCD Mallorca,78,Club Atlético de Madrid,0,1,A,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498735,La Liga,2024/25,13,2024-11-10T17:30:00Z,FINISHED,82,Getafe CF,298,Girona FC,0,1,A,Coliseum,Getafe,Spanien,40.30571,-3.73295
 498741,La Liga,2024/25,13,2024-11-10T17:30:00Z,FINISHED,250,Real Valladolid CF,77,Athletic Club,1,1,D,Nuevo Estadio Municipal José Zorrilla,Valladolid,Spanien,41.65541,-4.72353
-498740,La Liga,2024/25,13,2024-11-10T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,81,FC Barcelona,1,0,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498740,La Liga,2024/25,13,2024-11-10T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,81,FC Barcelona,1,0,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498748,La Liga,2024/25,14,2024-11-22T20:00:00Z,FINISHED,82,Getafe CF,250,Real Valladolid CF,2,0,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
 498750,La Liga,2024/25,14,2024-11-23T13:00:00Z,FINISHED,95,Valencia CF,90,Real Betis Balompié,4,2,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 498744,La Liga,2024/25,14,2024-11-23T15:15:00Z,FINISHED,78,Club Atlético de Madrid,263,Deportivo Alavés,2,1,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
@@ -2574,17 +2574,17 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498749,La Liga,2024/25,14,2024-11-24T15:15:00Z,FINISHED,559,Sevilla FC,87,Rayo Vallecano de Madrid,1,0,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 498746,La Liga,2024/25,14,2024-11-24T17:30:00Z,FINISHED,745,CD Leganés,86,Real Madrid CF,0,3,A,Estadio Municipal de Butarque,Leganés,Spanien,40.32718,-3.7635
 498743,La Liga,2024/25,14,2024-11-24T20:00:00Z,FINISHED,77,Athletic Club,92,Real Sociedad de Fútbol,1,0,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
-498758,La Liga,2024/25,15,2024-11-29T20:00:00Z,FINISHED,89,RCD Mallorca,95,Valencia CF,2,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498758,La Liga,2024/25,15,2024-11-29T20:00:00Z,FINISHED,89,RCD Mallorca,95,Valencia CF,2,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498754,La Liga,2024/25,15,2024-11-30T13:00:00Z,FINISHED,81,FC Barcelona,275,UD Las Palmas,1,2,A,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 498753,La Liga,2024/25,15,2024-11-30T15:15:00Z,FINISHED,263,Deportivo Alavés,745,CD Leganés,1,1,D,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 498762,La Liga,2024/25,15,2024-11-30T17:30:00Z,FINISHED,80,RCD Espanyol de Barcelona,558,RC Celta de Vigo,3,1,H,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 498761,La Liga,2024/25,15,2024-11-30T20:00:00Z,FINISHED,250,Real Valladolid CF,78,Club Atlético de Madrid,0,5,A,Nuevo Estadio Municipal José Zorrilla,Valladolid,Spanien,41.65541,-4.72353
-498756,La Liga,2024/25,15,2024-12-01T13:00:00Z,FINISHED,94,Villarreal CF,298,Girona FC,2,2,D,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498756,La Liga,2024/25,15,2024-12-01T13:00:00Z,FINISHED,94,Villarreal CF,298,Girona FC,2,2,D,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498759,La Liga,2024/25,15,2024-12-01T15:15:00Z,FINISHED,86,Real Madrid CF,82,Getafe CF,2,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 498757,La Liga,2024/25,15,2024-12-01T17:30:00Z,FINISHED,87,Rayo Vallecano de Madrid,77,Athletic Club,1,2,A,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
-498760,La Liga,2024/25,15,2024-12-01T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,90,Real Betis Balompié,2,0,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498760,La Liga,2024/25,15,2024-12-01T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,90,Real Betis Balompié,2,0,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498755,La Liga,2024/25,15,2024-12-02T20:00:00Z,FINISHED,559,Sevilla FC,79,CA Osasuna,1,1,D,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
-498798,La Liga,2024/25,19,2024-12-03T18:00:00Z,FINISHED,89,RCD Mallorca,81,FC Barcelona,1,5,A,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498798,La Liga,2024/25,19,2024-12-03T18:00:00Z,FINISHED,89,RCD Mallorca,81,FC Barcelona,1,5,A,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498793,La Liga,2024/25,19,2024-12-04T20:00:00Z,FINISHED,77,Athletic Club,86,Real Madrid CF,2,1,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 498768,La Liga,2024/25,16,2024-12-06T20:00:00Z,FINISHED,558,RC Celta de Vigo,89,RCD Mallorca,2,0,H,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 498771,La Liga,2024/25,16,2024-12-07T13:00:00Z,FINISHED,275,UD Las Palmas,250,Real Valladolid CF,2,1,H,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
@@ -2598,15 +2598,15 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498772,La Liga,2024/25,16,2024-12-09T20:00:00Z,FINISHED,82,Getafe CF,80,RCD Espanyol de Barcelona,1,0,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
 498781,La Liga,2024/25,17,2024-12-13T20:00:00Z,FINISHED,250,Real Valladolid CF,95,Valencia CF,1,0,H,Nuevo Estadio Municipal José Zorrilla,Valladolid,Spanien,41.65541,-4.72353
 498782,La Liga,2024/25,17,2024-12-14T13:00:00Z,FINISHED,80,RCD Espanyol de Barcelona,79,CA Osasuna,0,0,D,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
-498779,La Liga,2024/25,17,2024-12-14T15:15:00Z,FINISHED,89,RCD Mallorca,298,Girona FC,2,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498779,La Liga,2024/25,17,2024-12-14T15:15:00Z,FINISHED,89,RCD Mallorca,298,Girona FC,2,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498776,La Liga,2024/25,17,2024-12-14T17:30:00Z,FINISHED,559,Sevilla FC,558,RC Celta de Vigo,1,0,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 498778,La Liga,2024/25,17,2024-12-14T20:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,86,Real Madrid CF,3,3,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 498773,La Liga,2024/25,17,2024-12-15T13:00:00Z,FINISHED,78,Club Atlético de Madrid,82,Getafe CF,1,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 498774,La Liga,2024/25,17,2024-12-15T15:15:00Z,FINISHED,263,Deportivo Alavés,77,Athletic Club,1,1,D,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
-498777,La Liga,2024/25,17,2024-12-15T17:30:00Z,FINISHED,94,Villarreal CF,90,Real Betis Balompié,1,2,A,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
-498780,La Liga,2024/25,17,2024-12-15T17:30:00Z,FINISHED,92,Real Sociedad de Fútbol,275,UD Las Palmas,0,0,D,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498777,La Liga,2024/25,17,2024-12-15T17:30:00Z,FINISHED,94,Villarreal CF,90,Real Betis Balompié,1,2,A,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
+498780,La Liga,2024/25,17,2024-12-15T17:30:00Z,FINISHED,92,Real Sociedad de Fútbol,275,UD Las Palmas,0,0,D,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498775,La Liga,2024/25,17,2024-12-15T20:00:00Z,FINISHED,81,FC Barcelona,745,CD Leganés,0,1,A,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
-498731,La Liga,2024/25,12,2024-12-18T20:30:00Z,FINISHED,94,Villarreal CF,87,Rayo Vallecano de Madrid,1,1,D,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498731,La Liga,2024/25,12,2024-12-18T20:30:00Z,FINISHED,94,Villarreal CF,87,Rayo Vallecano de Madrid,1,1,D,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498742,La Liga,2024/25,13,2024-12-18T20:30:00Z,FINISHED,80,RCD Espanyol de Barcelona,95,Valencia CF,1,1,D,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 498789,La Liga,2024/25,18,2024-12-20T20:00:00Z,FINISHED,298,Girona FC,250,Real Valladolid CF,3,0,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 498788,La Liga,2024/25,18,2024-12-21T13:00:00Z,FINISHED,82,Getafe CF,89,RCD Mallorca,0,1,A,Coliseum,Getafe,Spanien,40.30571,-3.73295
@@ -2626,7 +2626,7 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498796,La Liga,2024/25,19,2025-01-11T20:00:00Z,FINISHED,559,Sevilla FC,95,Valencia CF,1,1,D,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 498801,La Liga,2024/25,19,2025-01-12T13:00:00Z,FINISHED,275,UD Las Palmas,82,Getafe CF,1,2,A,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 498794,La Liga,2024/25,19,2025-01-12T15:15:00Z,FINISHED,78,Club Atlético de Madrid,79,CA Osasuna,1,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
-498799,La Liga,2024/25,19,2025-01-13T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,94,Villarreal CF,1,0,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498799,La Liga,2024/25,19,2025-01-13T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,94,Villarreal CF,1,0,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498812,La Liga,2024/25,20,2025-01-17T20:00:00Z,FINISHED,80,RCD Espanyol de Barcelona,250,Real Valladolid CF,2,1,H,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 498808,La Liga,2024/25,20,2025-01-18T13:00:00Z,FINISHED,298,Girona FC,559,Sevilla FC,1,2,A,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 498805,La Liga,2024/25,20,2025-01-18T15:15:00Z,FINISHED,745,CD Leganés,78,Club Atlético de Madrid,1,0,H,Estadio Municipal de Butarque,Leganés,Spanien,40.32718,-3.7635
@@ -2636,20 +2636,20 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498811,La Liga,2024/25,20,2025-01-19T15:15:00Z,FINISHED,86,Real Madrid CF,275,UD Las Palmas,4,1,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 498804,La Liga,2024/25,20,2025-01-19T17:30:00Z,FINISHED,79,CA Osasuna,87,Rayo Vallecano de Madrid,1,1,D,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 498809,La Liga,2024/25,20,2025-01-19T20:00:00Z,FINISHED,95,Valencia CF,92,Real Sociedad de Fútbol,1,0,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
-498810,La Liga,2024/25,20,2025-01-20T20:00:00Z,FINISHED,94,Villarreal CF,89,RCD Mallorca,4,0,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498810,La Liga,2024/25,20,2025-01-20T20:00:00Z,FINISHED,94,Villarreal CF,89,RCD Mallorca,4,0,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498821,La Liga,2024/25,21,2025-01-24T20:00:00Z,FINISHED,275,UD Las Palmas,79,CA Osasuna,1,1,D,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
-498818,La Liga,2024/25,21,2025-01-25T13:00:00Z,FINISHED,89,RCD Mallorca,90,Real Betis Balompié,0,1,A,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498818,La Liga,2024/25,21,2025-01-25T13:00:00Z,FINISHED,89,RCD Mallorca,90,Real Betis Balompié,0,1,A,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498814,La Liga,2024/25,21,2025-01-25T15:15:00Z,FINISHED,78,Club Atlético de Madrid,94,Villarreal CF,1,1,D,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 498822,La Liga,2024/25,21,2025-01-25T17:30:00Z,FINISHED,559,Sevilla FC,80,RCD Espanyol de Barcelona,1,1,D,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 498820,La Liga,2024/25,21,2025-01-25T20:00:00Z,FINISHED,250,Real Valladolid CF,86,Real Madrid CF,0,3,A,Nuevo Estadio Municipal José Zorrilla,Valladolid,Spanien,41.65541,-4.72353
 498817,La Liga,2024/25,21,2025-01-26T13:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,298,Girona FC,2,1,H,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
-498819,La Liga,2024/25,21,2025-01-26T15:15:00Z,FINISHED,92,Real Sociedad de Fútbol,82,Getafe CF,0,3,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498819,La Liga,2024/25,21,2025-01-26T15:15:00Z,FINISHED,92,Real Sociedad de Fútbol,82,Getafe CF,0,3,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498813,La Liga,2024/25,21,2025-01-26T17:30:00Z,FINISHED,77,Athletic Club,745,CD Leganés,0,0,D,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 498816,La Liga,2024/25,21,2025-01-26T20:00:00Z,FINISHED,81,FC Barcelona,95,Valencia CF,7,1,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 498815,La Liga,2024/25,21,2025-01-27T20:00:00Z,FINISHED,263,Deportivo Alavés,558,RC Celta de Vigo,1,1,D,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 498826,La Liga,2024/25,22,2025-01-31T20:00:00Z,FINISHED,745,CD Leganés,87,Rayo Vallecano de Madrid,0,1,A,Estadio Municipal de Butarque,Leganés,Spanien,40.32718,-3.7635
 498828,La Liga,2024/25,22,2025-02-01T13:00:00Z,FINISHED,82,Getafe CF,559,Sevilla FC,0,0,D,Coliseum,Getafe,Spanien,40.30571,-3.73295
-498831,La Liga,2024/25,22,2025-02-01T15:15:00Z,FINISHED,94,Villarreal CF,250,Real Valladolid CF,5,1,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498831,La Liga,2024/25,22,2025-02-01T15:15:00Z,FINISHED,94,Villarreal CF,250,Real Valladolid CF,5,1,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498823,La Liga,2024/25,22,2025-02-01T17:30:00Z,FINISHED,78,Club Atlético de Madrid,89,RCD Mallorca,2,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 498832,La Liga,2024/25,22,2025-02-01T20:00:00Z,FINISHED,80,RCD Espanyol de Barcelona,86,Real Madrid CF,1,0,H,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 498827,La Liga,2024/25,22,2025-02-02T13:00:00Z,FINISHED,81,FC Barcelona,263,Deportivo Alavés,1,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
@@ -2664,17 +2664,17 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498840,La Liga,2024/25,23,2025-02-08T20:00:00Z,FINISHED,86,Real Madrid CF,78,Club Atlético de Madrid,1,1,D,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 498835,La Liga,2024/25,23,2025-02-09T13:00:00Z,FINISHED,263,Deportivo Alavés,82,Getafe CF,0,1,A,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 498837,La Liga,2024/25,23,2025-02-09T15:15:00Z,FINISHED,95,Valencia CF,745,CD Leganés,2,0,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
-498842,La Liga,2024/25,23,2025-02-09T17:30:00Z,FINISHED,92,Real Sociedad de Fútbol,80,RCD Espanyol de Barcelona,2,1,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498842,La Liga,2024/25,23,2025-02-09T17:30:00Z,FINISHED,92,Real Sociedad de Fútbol,80,RCD Espanyol de Barcelona,2,1,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498836,La Liga,2024/25,23,2025-02-09T20:00:00Z,FINISHED,559,Sevilla FC,81,FC Barcelona,1,4,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
-498839,La Liga,2024/25,23,2025-02-10T20:00:00Z,FINISHED,89,RCD Mallorca,79,CA Osasuna,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498839,La Liga,2024/25,23,2025-02-10T20:00:00Z,FINISHED,89,RCD Mallorca,79,CA Osasuna,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498848,La Liga,2024/25,24,2025-02-14T20:00:00Z,FINISHED,298,Girona FC,82,Getafe CF,1,2,A,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 498846,La Liga,2024/25,24,2025-02-15T13:00:00Z,FINISHED,745,CD Leganés,263,Deportivo Alavés,3,3,D,Estadio Municipal de Butarque,Leganés,Spanien,40.32718,-3.7635
 498845,La Liga,2024/25,24,2025-02-15T15:15:00Z,FINISHED,79,CA Osasuna,86,Real Madrid CF,1,1,D,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 498843,La Liga,2024/25,24,2025-02-15T17:30:00Z,FINISHED,78,Club Atlético de Madrid,558,RC Celta de Vigo,1,1,D,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
-498849,La Liga,2024/25,24,2025-02-15T20:00:00Z,FINISHED,94,Villarreal CF,95,Valencia CF,1,1,D,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498849,La Liga,2024/25,24,2025-02-15T20:00:00Z,FINISHED,94,Villarreal CF,95,Valencia CF,1,1,D,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498852,La Liga,2024/25,24,2025-02-16T13:00:00Z,FINISHED,80,RCD Espanyol de Barcelona,77,Athletic Club,1,1,D,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 498851,La Liga,2024/25,24,2025-02-16T15:15:00Z,FINISHED,250,Real Valladolid CF,559,Sevilla FC,0,4,A,Nuevo Estadio Municipal José Zorrilla,Valladolid,Spanien,41.65541,-4.72353
-498850,La Liga,2024/25,24,2025-02-16T17:30:00Z,FINISHED,89,RCD Mallorca,275,UD Las Palmas,3,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498850,La Liga,2024/25,24,2025-02-16T17:30:00Z,FINISHED,89,RCD Mallorca,275,UD Las Palmas,3,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498844,La Liga,2024/25,24,2025-02-16T20:00:00Z,FINISHED,90,Real Betis Balompié,92,Real Sociedad de Fútbol,3,0,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 498847,La Liga,2024/25,24,2025-02-17T20:00:00Z,FINISHED,81,FC Barcelona,87,Rayo Vallecano de Madrid,1,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 498854,La Liga,2024/25,25,2025-02-21T20:00:00Z,FINISHED,558,RC Celta de Vigo,79,CA Osasuna,1,0,H,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
@@ -2685,7 +2685,7 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498853,La Liga,2024/25,25,2025-02-23T13:00:00Z,FINISHED,77,Athletic Club,250,Real Valladolid CF,7,1,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 498859,La Liga,2024/25,25,2025-02-23T15:15:00Z,FINISHED,86,Real Madrid CF,298,Girona FC,2,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 498855,La Liga,2024/25,25,2025-02-23T17:30:00Z,FINISHED,82,Getafe CF,90,Real Betis Balompié,1,2,A,Coliseum,Getafe,Spanien,40.30571,-3.73295
-498860,La Liga,2024/25,25,2025-02-23T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,745,CD Leganés,3,0,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498860,La Liga,2024/25,25,2025-02-23T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,745,CD Leganés,3,0,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498856,La Liga,2024/25,25,2025-02-24T20:00:00Z,FINISHED,559,Sevilla FC,89,RCD Mallorca,1,1,D,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 498871,La Liga,2024/25,26,2025-02-28T20:00:00Z,FINISHED,250,Real Valladolid CF,275,UD Las Palmas,1,1,D,Nuevo Estadio Municipal José Zorrilla,Valladolid,Spanien,41.65541,-4.72353
 498868,La Liga,2024/25,26,2025-03-01T13:00:00Z,FINISHED,298,Girona FC,558,RC Celta de Vigo,2,2,D,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
@@ -2694,7 +2694,7 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498863,La Liga,2024/25,26,2025-03-01T20:00:00Z,FINISHED,78,Club Atlético de Madrid,77,Athletic Club,1,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 498866,La Liga,2024/25,26,2025-03-02T13:00:00Z,FINISHED,745,CD Leganés,82,Getafe CF,1,0,H,Estadio Municipal de Butarque,Leganés,Spanien,40.32718,-3.7635
 498867,La Liga,2024/25,26,2025-03-02T15:15:00Z,FINISHED,81,FC Barcelona,92,Real Sociedad de Fútbol,4,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
-498870,La Liga,2024/25,26,2025-03-02T17:30:00Z,FINISHED,89,RCD Mallorca,263,Deportivo Alavés,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498870,La Liga,2024/25,26,2025-03-02T17:30:00Z,FINISHED,89,RCD Mallorca,263,Deportivo Alavés,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498865,La Liga,2024/25,26,2025-03-02T20:00:00Z,FINISHED,79,CA Osasuna,95,Valencia CF,3,3,D,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 498875,La Liga,2024/25,27,2025-03-08T13:00:00Z,FINISHED,558,RC Celta de Vigo,745,CD Leganés,2,1,H,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 498876,La Liga,2024/25,27,2025-03-08T15:15:00Z,FINISHED,263,Deportivo Alavés,94,Villarreal CF,1,0,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
@@ -2703,12 +2703,12 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498880,La Liga,2024/25,27,2025-03-09T15:15:00Z,FINISHED,86,Real Madrid CF,87,Rayo Vallecano de Madrid,2,1,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 498873,La Liga,2024/25,27,2025-03-09T17:30:00Z,FINISHED,77,Athletic Club,89,RCD Mallorca,1,1,D,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 498874,La Liga,2024/25,27,2025-03-09T17:30:00Z,FINISHED,90,Real Betis Balompié,275,UD Las Palmas,1,0,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
-498881,La Liga,2024/25,27,2025-03-09T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,559,Sevilla FC,0,1,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498881,La Liga,2024/25,27,2025-03-09T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,559,Sevilla FC,0,1,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498882,La Liga,2024/25,27,2025-03-10T20:00:00Z,FINISHED,80,RCD Espanyol de Barcelona,298,Girona FC,1,1,D,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 498891,La Liga,2024/25,28,2025-03-14T20:00:00Z,FINISHED,275,UD Las Palmas,263,Deportivo Alavés,2,2,D,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 498890,La Liga,2024/25,28,2025-03-15T13:00:00Z,FINISHED,250,Real Valladolid CF,558,RC Celta de Vigo,0,1,A,Nuevo Estadio Municipal José Zorrilla,Valladolid,Spanien,41.65541,-4.72353
-498892,La Liga,2024/25,28,2025-03-15T15:15:00Z,FINISHED,89,RCD Mallorca,80,RCD Espanyol de Barcelona,2,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
-498888,La Liga,2024/25,28,2025-03-15T17:30:00Z,FINISHED,94,Villarreal CF,86,Real Madrid CF,1,2,A,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498892,La Liga,2024/25,28,2025-03-15T15:15:00Z,FINISHED,89,RCD Mallorca,80,RCD Espanyol de Barcelona,2,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
+498888,La Liga,2024/25,28,2025-03-15T17:30:00Z,FINISHED,94,Villarreal CF,86,Real Madrid CF,1,2,A,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498886,La Liga,2024/25,28,2025-03-15T20:00:00Z,FINISHED,298,Girona FC,95,Valencia CF,1,1,D,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 498885,La Liga,2024/25,28,2025-03-16T13:00:00Z,FINISHED,745,CD Leganés,90,Real Betis Balompié,2,3,A,Estadio Municipal de Butarque,Leganés,Spanien,40.32718,-3.7635
 498887,La Liga,2024/25,28,2025-03-16T15:15:00Z,FINISHED,559,Sevilla FC,77,Athletic Club,0,1,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
@@ -2716,7 +2716,7 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498889,La Liga,2024/25,28,2025-03-16T17:30:00Z,FINISHED,87,Rayo Vallecano de Madrid,92,Real Sociedad de Fútbol,2,2,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 498883,La Liga,2024/25,28,2025-03-16T20:00:00Z,FINISHED,78,Club Atlético de Madrid,81,FC Barcelona,2,4,A,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 498877,La Liga,2024/25,27,2025-03-27T20:00:00Z,FINISHED,81,FC Barcelona,79,CA Osasuna,3,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
-498901,La Liga,2024/25,29,2025-03-29T13:00:00Z,FINISHED,92,Real Sociedad de Fútbol,250,Real Valladolid CF,2,1,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498901,La Liga,2024/25,29,2025-03-29T13:00:00Z,FINISHED,92,Real Sociedad de Fútbol,250,Real Valladolid CF,2,1,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498902,La Liga,2024/25,29,2025-03-29T15:15:00Z,FINISHED,80,RCD Espanyol de Barcelona,78,Club Atlético de Madrid,1,1,D,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 498896,La Liga,2024/25,29,2025-03-29T17:30:00Z,FINISHED,263,Deportivo Alavés,87,Rayo Vallecano de Madrid,0,2,A,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 498900,La Liga,2024/25,29,2025-03-29T20:00:00Z,FINISHED,86,Real Madrid CF,745,CD Leganés,3,2,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
@@ -2729,15 +2729,15 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498912,La Liga,2024/25,30,2025-04-04T19:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,80,RCD Espanyol de Barcelona,0,4,A,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 498905,La Liga,2024/25,30,2025-04-05T12:00:00Z,FINISHED,298,Girona FC,263,Deportivo Alavés,0,1,A,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 498909,La Liga,2024/25,30,2025-04-05T14:15:00Z,FINISHED,86,Real Madrid CF,95,Valencia CF,1,2,A,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
-498908,La Liga,2024/25,30,2025-04-05T16:30:00Z,FINISHED,89,RCD Mallorca,558,RC Celta de Vigo,1,2,A,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498908,La Liga,2024/25,30,2025-04-05T16:30:00Z,FINISHED,89,RCD Mallorca,558,RC Celta de Vigo,1,2,A,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498904,La Liga,2024/25,30,2025-04-05T19:00:00Z,FINISHED,81,FC Barcelona,90,Real Betis Balompié,1,1,D,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 498911,La Liga,2024/25,30,2025-04-06T12:00:00Z,FINISHED,275,UD Las Palmas,92,Real Sociedad de Fútbol,1,3,A,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 498906,La Liga,2024/25,30,2025-04-06T14:15:00Z,FINISHED,559,Sevilla FC,78,Club Atlético de Madrid,1,2,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 498910,La Liga,2024/25,30,2025-04-06T16:30:00Z,FINISHED,250,Real Valladolid CF,82,Getafe CF,0,4,A,Nuevo Estadio Municipal José Zorrilla,Valladolid,Spanien,41.65541,-4.72353
-498907,La Liga,2024/25,30,2025-04-06T19:00:00Z,FINISHED,94,Villarreal CF,77,Athletic Club,0,0,D,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498907,La Liga,2024/25,30,2025-04-06T19:00:00Z,FINISHED,94,Villarreal CF,77,Athletic Club,0,0,D,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498903,La Liga,2024/25,30,2025-04-07T19:00:00Z,FINISHED,745,CD Leganés,79,CA Osasuna,1,1,D,Estadio Municipal de Butarque,Leganés,Spanien,40.32718,-3.7635
 498920,La Liga,2024/25,31,2025-04-11T19:00:00Z,FINISHED,95,Valencia CF,559,Sevilla FC,1,0,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
-498921,La Liga,2024/25,31,2025-04-12T12:00:00Z,FINISHED,92,Real Sociedad de Fútbol,89,RCD Mallorca,0,2,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498921,La Liga,2024/25,31,2025-04-12T12:00:00Z,FINISHED,92,Real Sociedad de Fútbol,89,RCD Mallorca,0,2,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498919,La Liga,2024/25,31,2025-04-12T14:15:00Z,FINISHED,82,Getafe CF,275,UD Las Palmas,1,3,A,Coliseum,Getafe,Spanien,40.30571,-3.73295
 498922,La Liga,2024/25,31,2025-04-12T16:30:00Z,FINISHED,558,RC Celta de Vigo,80,RCD Espanyol de Barcelona,0,2,A,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 498917,La Liga,2024/25,31,2025-04-12T19:00:00Z,FINISHED,745,CD Leganés,81,FC Barcelona,0,1,A,Estadio Municipal de Butarque,Leganés,Spanien,40.32718,-3.7635
@@ -2749,10 +2749,10 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498932,La Liga,2024/25,32,2025-04-18T19:00:00Z,FINISHED,80,RCD Espanyol de Barcelona,82,Getafe CF,1,0,H,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 498927,La Liga,2024/25,32,2025-04-19T12:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,95,Valencia CF,1,1,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 498923,La Liga,2024/25,32,2025-04-19T14:15:00Z,FINISHED,81,FC Barcelona,558,RC Celta de Vigo,4,3,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
-498928,La Liga,2024/25,32,2025-04-19T16:30:00Z,FINISHED,89,RCD Mallorca,745,CD Leganés,0,0,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498928,La Liga,2024/25,32,2025-04-19T16:30:00Z,FINISHED,89,RCD Mallorca,745,CD Leganés,0,0,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498931,La Liga,2024/25,32,2025-04-19T19:00:00Z,FINISHED,275,UD Las Palmas,78,Club Atlético de Madrid,1,0,H,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 498930,La Liga,2024/25,32,2025-04-20T12:00:00Z,FINISHED,250,Real Valladolid CF,79,CA Osasuna,2,3,A,Nuevo Estadio Municipal José Zorrilla,Valladolid,Spanien,41.65541,-4.72353
-498926,La Liga,2024/25,32,2025-04-20T14:15:00Z,FINISHED,94,Villarreal CF,92,Real Sociedad de Fútbol,2,2,D,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498926,La Liga,2024/25,32,2025-04-20T14:15:00Z,FINISHED,94,Villarreal CF,92,Real Sociedad de Fútbol,2,2,D,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498925,La Liga,2024/25,32,2025-04-20T16:30:00Z,FINISHED,559,Sevilla FC,263,Deportivo Alavés,1,1,D,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 498929,La Liga,2024/25,32,2025-04-20T19:00:00Z,FINISHED,86,Real Madrid CF,77,Athletic Club,1,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 498924,La Liga,2024/25,32,2025-04-21T19:00:00Z,FINISHED,298,Girona FC,90,Real Betis Balompié,1,3,A,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
@@ -2766,32 +2766,32 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498937,La Liga,2024/25,33,2025-04-24T17:00:00Z,FINISHED,745,CD Leganés,298,Girona FC,1,1,D,Estadio Municipal de Butarque,Leganés,Spanien,40.32718,-3.7635
 498934,La Liga,2024/25,33,2025-04-24T19:30:00Z,FINISHED,78,Club Atlético de Madrid,87,Rayo Vallecano de Madrid,3,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 498935,La Liga,2024/25,33,2025-04-24T19:30:00Z,FINISHED,90,Real Betis Balompié,250,Real Valladolid CF,5,1,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
-498872,La Liga,2024/25,26,2025-04-27T14:15:00Z,FINISHED,94,Villarreal CF,80,RCD Espanyol de Barcelona,1,0,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498872,La Liga,2024/25,26,2025-04-27T14:15:00Z,FINISHED,94,Villarreal CF,80,RCD Espanyol de Barcelona,1,0,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498947,La Liga,2024/25,34,2025-05-02T19:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,82,Getafe CF,1,0,H,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 498943,La Liga,2024/25,34,2025-05-03T12:00:00Z,FINISHED,263,Deportivo Alavés,78,Club Atlético de Madrid,0,0,D,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
-498946,La Liga,2024/25,34,2025-05-03T14:15:00Z,FINISHED,94,Villarreal CF,79,CA Osasuna,4,2,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498946,La Liga,2024/25,34,2025-05-03T14:15:00Z,FINISHED,94,Villarreal CF,79,CA Osasuna,4,2,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498951,La Liga,2024/25,34,2025-05-03T16:30:00Z,FINISHED,275,UD Las Palmas,95,Valencia CF,2,3,A,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 498950,La Liga,2024/25,34,2025-05-03T19:00:00Z,FINISHED,250,Real Valladolid CF,81,FC Barcelona,1,2,A,Nuevo Estadio Municipal José Zorrilla,Valladolid,Spanien,41.65541,-4.72353
 498948,La Liga,2024/25,34,2025-05-04T12:00:00Z,FINISHED,86,Real Madrid CF,558,RC Celta de Vigo,3,2,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 498945,La Liga,2024/25,34,2025-05-04T14:15:00Z,FINISHED,559,Sevilla FC,745,CD Leganés,2,2,D,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 498952,La Liga,2024/25,34,2025-05-04T16:30:00Z,FINISHED,80,RCD Espanyol de Barcelona,90,Real Betis Balompié,1,2,A,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
-498949,La Liga,2024/25,34,2025-05-04T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,77,Athletic Club,0,0,D,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498949,La Liga,2024/25,34,2025-05-04T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,77,Athletic Club,0,0,D,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498944,La Liga,2024/25,34,2025-05-05T19:00:00Z,FINISHED,298,Girona FC,89,RCD Mallorca,1,0,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 498961,La Liga,2024/25,35,2025-05-09T19:00:00Z,FINISHED,275,UD Las Palmas,87,Rayo Vallecano de Madrid,0,1,A,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 498959,La Liga,2024/25,35,2025-05-10T12:00:00Z,FINISHED,95,Valencia CF,82,Getafe CF,3,0,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 498956,La Liga,2024/25,35,2025-05-10T14:15:00Z,FINISHED,558,RC Celta de Vigo,559,Sevilla FC,3,2,H,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 498958,La Liga,2024/25,35,2025-05-10T16:30:00Z,FINISHED,298,Girona FC,94,Villarreal CF,0,1,A,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
-498960,La Liga,2024/25,35,2025-05-10T16:30:00Z,FINISHED,89,RCD Mallorca,250,Real Valladolid CF,2,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+498960,La Liga,2024/25,35,2025-05-10T16:30:00Z,FINISHED,89,RCD Mallorca,250,Real Valladolid CF,2,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 498954,La Liga,2024/25,35,2025-05-10T19:00:00Z,FINISHED,78,Club Atlético de Madrid,92,Real Sociedad de Fútbol,4,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 498962,La Liga,2024/25,35,2025-05-11T12:00:00Z,FINISHED,745,CD Leganés,80,RCD Espanyol de Barcelona,3,2,H,Estadio Municipal de Butarque,Leganés,Spanien,40.32718,-3.7635
 498957,La Liga,2024/25,35,2025-05-11T14:15:00Z,FINISHED,81,FC Barcelona,86,Real Madrid CF,4,3,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 498953,La Liga,2024/25,35,2025-05-11T16:30:00Z,FINISHED,77,Athletic Club,263,Deportivo Alavés,1,0,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 498955,La Liga,2024/25,35,2025-05-11T19:00:00Z,FINISHED,90,Real Betis Balompié,79,CA Osasuna,1,1,D,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 498971,La Liga,2024/25,36,2025-05-13T17:00:00Z,FINISHED,250,Real Valladolid CF,298,Girona FC,0,1,A,Nuevo Estadio Municipal José Zorrilla,Valladolid,Spanien,41.65541,-4.72353
-498970,La Liga,2024/25,36,2025-05-13T18:00:00Z,FINISHED,92,Real Sociedad de Fútbol,558,RC Celta de Vigo,0,1,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498970,La Liga,2024/25,36,2025-05-13T18:00:00Z,FINISHED,92,Real Sociedad de Fútbol,558,RC Celta de Vigo,0,1,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498966,La Liga,2024/25,36,2025-05-13T19:30:00Z,FINISHED,559,Sevilla FC,275,UD Las Palmas,1,0,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 498964,La Liga,2024/25,36,2025-05-14T17:00:00Z,FINISHED,263,Deportivo Alavés,95,Valencia CF,1,0,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
-498967,La Liga,2024/25,36,2025-05-14T17:00:00Z,FINISHED,94,Villarreal CF,745,CD Leganés,3,0,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498967,La Liga,2024/25,36,2025-05-14T17:00:00Z,FINISHED,94,Villarreal CF,745,CD Leganés,3,0,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498969,La Liga,2024/25,36,2025-05-14T19:30:00Z,FINISHED,86,Real Madrid CF,89,RCD Mallorca,2,1,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 498963,La Liga,2024/25,36,2025-05-15T17:00:00Z,FINISHED,79,CA Osasuna,78,Club Atlético de Madrid,2,0,H,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 498968,La Liga,2024/25,36,2025-05-15T17:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,90,Real Betis Balompié,2,2,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
@@ -2802,8 +2802,8 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498975,La Liga,2024/25,37,2025-05-18T17:00:00Z,FINISHED,81,FC Barcelona,94,Villarreal CF,2,3,A,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 498976,La Liga,2024/25,37,2025-05-18T17:00:00Z,FINISHED,559,Sevilla FC,86,Real Madrid CF,0,2,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 498977,La Liga,2024/25,37,2025-05-18T17:00:00Z,FINISHED,95,Valencia CF,77,Athletic Club,0,1,A,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
-498978,La Liga,2024/25,37,2025-05-18T17:00:00Z,FINISHED,89,RCD Mallorca,82,Getafe CF,1,2,A,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
-498979,La Liga,2024/25,37,2025-05-18T17:00:00Z,FINISHED,92,Real Sociedad de Fútbol,298,Girona FC,3,2,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+498978,La Liga,2024/25,37,2025-05-18T17:00:00Z,FINISHED,89,RCD Mallorca,82,Getafe CF,1,2,A,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
+498979,La Liga,2024/25,37,2025-05-18T17:00:00Z,FINISHED,92,Real Sociedad de Fútbol,298,Girona FC,3,2,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 498980,La Liga,2024/25,37,2025-05-18T17:00:00Z,FINISHED,250,Real Valladolid CF,263,Deportivo Alavés,0,1,A,Nuevo Estadio Municipal José Zorrilla,Valladolid,Spanien,41.65541,-4.72353
 498981,La Liga,2024/25,37,2025-05-18T17:00:00Z,FINISHED,275,UD Las Palmas,745,CD Leganés,0,1,A,Estadio de Gran Canaria,Las Palmas de Gran Canaria,Spanien,28.10178,-15.41573
 498982,La Liga,2024/25,37,2025-05-18T17:00:00Z,FINISHED,79,CA Osasuna,80,RCD Espanyol de Barcelona,2,0,H,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
@@ -2815,11 +2815,11 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 498987,La Liga,2024/25,38,2025-05-24T19:00:00Z,FINISHED,82,Getafe CF,558,RC Celta de Vigo,1,2,A,Coliseum,Getafe,Spanien,40.30571,-3.73295
 498990,La Liga,2024/25,38,2025-05-24T19:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,89,RCD Mallorca,0,0,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 498988,La Liga,2024/25,38,2025-05-25T12:00:00Z,FINISHED,298,Girona FC,78,Club Atlético de Madrid,0,4,A,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
-498989,La Liga,2024/25,38,2025-05-25T14:15:00Z,FINISHED,94,Villarreal CF,559,Sevilla FC,4,2,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+498989,La Liga,2024/25,38,2025-05-25T14:15:00Z,FINISHED,94,Villarreal CF,559,Sevilla FC,4,2,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 498983,La Liga,2024/25,38,2025-05-25T19:00:00Z,FINISHED,77,Athletic Club,81,FC Barcelona,0,3,A,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 544214,La Liga,2025/26,1,2025-08-15T17:00:00Z,FINISHED,298,Girona FC,87,Rayo Vallecano de Madrid,1,3,A,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
-544220,La Liga,2025/26,1,2025-08-15T19:30:00Z,FINISHED,94,Villarreal CF,1048,Real Oviedo,2,0,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
-544216,La Liga,2025/26,1,2025-08-16T17:30:00Z,FINISHED,89,RCD Mallorca,81,FC Barcelona,0,3,A,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544220,La Liga,2025/26,1,2025-08-15T19:30:00Z,FINISHED,94,Villarreal CF,1048,Real Oviedo,2,0,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
+544216,La Liga,2025/26,1,2025-08-16T17:30:00Z,FINISHED,89,RCD Mallorca,81,FC Barcelona,0,3,A,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544211,La Liga,2025/26,1,2025-08-16T19:30:00Z,FINISHED,263,Deportivo Alavés,88,Levante UD,2,1,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 544219,La Liga,2025/26,1,2025-08-16T19:30:00Z,FINISHED,95,Valencia CF,92,Real Sociedad de Fútbol,1,1,D,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 544213,La Liga,2025/26,1,2025-08-17T15:00:00Z,FINISHED,558,RC Celta de Vigo,82,Getafe CF,0,2,A,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
@@ -2828,12 +2828,12 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544217,La Liga,2025/26,1,2025-08-18T19:00:00Z,FINISHED,285,Elche CF,90,Real Betis Balompié,1,1,D,Estadio Manuel Martínez Valero,Elche,Spanien,38.26218,-0.70107
 544218,La Liga,2025/26,1,2025-08-19T19:00:00Z,FINISHED,86,Real Madrid CF,79,CA Osasuna,1,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 544225,La Liga,2025/26,2,2025-08-22T19:30:00Z,FINISHED,90,Real Betis Balompié,263,Deportivo Alavés,1,0,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
-544227,La Liga,2025/26,2,2025-08-23T15:00:00Z,FINISHED,89,RCD Mallorca,558,RC Celta de Vigo,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544227,La Liga,2025/26,2,2025-08-23T15:00:00Z,FINISHED,89,RCD Mallorca,558,RC Celta de Vigo,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544222,La Liga,2025/26,2,2025-08-23T17:30:00Z,FINISHED,78,Club Atlético de Madrid,285,Elche CF,1,1,D,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 544226,La Liga,2025/26,2,2025-08-23T19:30:00Z,FINISHED,88,Levante UD,81,FC Barcelona,2,3,A,Estadio Ciudad de Valencia,Valencia,Spanien,39.47391,-0.37966
 544223,La Liga,2025/26,2,2025-08-24T15:00:00Z,FINISHED,79,CA Osasuna,95,Valencia CF,1,0,H,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
-544228,La Liga,2025/26,2,2025-08-24T17:30:00Z,FINISHED,92,Real Sociedad de Fútbol,80,RCD Espanyol de Barcelona,2,2,D,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
-544230,La Liga,2025/26,2,2025-08-24T17:30:00Z,FINISHED,94,Villarreal CF,298,Girona FC,5,0,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544228,La Liga,2025/26,2,2025-08-24T17:30:00Z,FINISHED,92,Real Sociedad de Fútbol,80,RCD Espanyol de Barcelona,2,2,D,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
+544230,La Liga,2025/26,2,2025-08-24T17:30:00Z,FINISHED,94,Villarreal CF,298,Girona FC,5,0,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544224,La Liga,2025/26,2,2025-08-24T19:30:00Z,FINISHED,1048,Real Oviedo,86,Real Madrid CF,0,3,A,Estadio Nuevo Carlos Tartiere,Oviedo,Spanien,43.36029,-5.84476
 544221,La Liga,2025/26,2,2025-08-25T17:30:00Z,FINISHED,77,Athletic Club,87,Rayo Vallecano de Madrid,1,0,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 544229,La Liga,2025/26,2,2025-08-25T19:30:00Z,FINISHED,559,Sevilla FC,82,Getafe CF,1,2,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
@@ -2850,7 +2850,7 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544238,La Liga,2025/26,3,2025-08-31T19:30:00Z,FINISHED,87,Rayo Vallecano de Madrid,81,FC Barcelona,1,1,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 544249,La Liga,2025/26,4,2025-09-12T19:00:00Z,FINISHED,559,Sevilla FC,285,Elche CF,2,2,D,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 544245,La Liga,2025/26,4,2025-09-13T12:00:00Z,FINISHED,82,Getafe CF,1048,Real Oviedo,2,0,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
-544250,La Liga,2025/26,4,2025-09-13T14:15:00Z,FINISHED,92,Real Sociedad de Fútbol,86,Real Madrid CF,1,2,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544250,La Liga,2025/26,4,2025-09-13T14:15:00Z,FINISHED,92,Real Sociedad de Fútbol,86,Real Madrid CF,1,2,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544247,La Liga,2025/26,4,2025-09-13T16:30:00Z,FINISHED,77,Athletic Club,263,Deportivo Alavés,0,1,A,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 544241,La Liga,2025/26,4,2025-09-13T19:00:00Z,FINISHED,78,Club Atlético de Madrid,94,Villarreal CF,2,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 544243,La Liga,2025/26,4,2025-09-14T12:00:00Z,FINISHED,558,RC Celta de Vigo,298,Girona FC,1,1,D,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
@@ -2861,11 +2861,11 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544253,La Liga,2025/26,5,2025-09-19T19:00:00Z,FINISHED,90,Real Betis Balompié,92,Real Sociedad de Fútbol,3,1,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 544255,La Liga,2025/26,5,2025-09-20T12:00:00Z,FINISHED,298,Girona FC,88,Levante UD,0,4,A,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 544259,La Liga,2025/26,5,2025-09-20T14:15:00Z,FINISHED,86,Real Madrid CF,80,RCD Espanyol de Barcelona,2,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
-544260,La Liga,2025/26,5,2025-09-20T16:30:00Z,FINISHED,94,Villarreal CF,79,CA Osasuna,2,1,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544260,La Liga,2025/26,5,2025-09-20T16:30:00Z,FINISHED,94,Villarreal CF,79,CA Osasuna,2,1,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544251,La Liga,2025/26,5,2025-09-20T16:30:00Z,FINISHED,263,Deportivo Alavés,559,Sevilla FC,1,2,A,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 544256,La Liga,2025/26,5,2025-09-20T19:00:00Z,FINISHED,95,Valencia CF,77,Athletic Club,2,0,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 544258,La Liga,2025/26,5,2025-09-21T12:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,558,RC Celta de Vigo,1,1,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
-544257,La Liga,2025/26,5,2025-09-21T14:15:00Z,FINISHED,89,RCD Mallorca,78,Club Atlético de Madrid,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544257,La Liga,2025/26,5,2025-09-21T14:15:00Z,FINISHED,89,RCD Mallorca,78,Club Atlético de Madrid,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544254,La Liga,2025/26,5,2025-09-21T16:30:00Z,FINISHED,285,Elche CF,1048,Real Oviedo,1,0,H,Estadio Manuel Martínez Valero,Elche,Spanien,38.26218,-0.70107
 544252,La Liga,2025/26,5,2025-09-21T19:00:00Z,FINISHED,81,FC Barcelona,82,Getafe CF,3,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 544261,La Liga,2025/26,6,2025-09-23T17:00:00Z,FINISHED,77,Athletic Club,298,Girona FC,1,1,D,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
@@ -2874,14 +2874,14 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544265,La Liga,2025/26,6,2025-09-23T19:30:00Z,FINISHED,559,Sevilla FC,94,Villarreal CF,1,2,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 544266,La Liga,2025/26,6,2025-09-24T17:00:00Z,FINISHED,82,Getafe CF,263,Deportivo Alavés,1,1,D,Coliseum,Getafe,Spanien,40.30571,-3.73295
 544262,La Liga,2025/26,6,2025-09-24T19:30:00Z,FINISHED,78,Club Atlético de Madrid,87,Rayo Vallecano de Madrid,3,2,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
-544270,La Liga,2025/26,6,2025-09-24T19:30:00Z,FINISHED,92,Real Sociedad de Fútbol,89,RCD Mallorca,1,0,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544270,La Liga,2025/26,6,2025-09-24T19:30:00Z,FINISHED,92,Real Sociedad de Fútbol,89,RCD Mallorca,1,0,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544269,La Liga,2025/26,6,2025-09-25T17:30:00Z,FINISHED,79,CA Osasuna,285,Elche CF,1,1,D,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 544267,La Liga,2025/26,6,2025-09-25T19:30:00Z,FINISHED,1048,Real Oviedo,81,FC Barcelona,1,3,A,Estadio Nuevo Carlos Tartiere,Oviedo,Spanien,43.36029,-5.84476
 544279,La Liga,2025/26,7,2025-09-26T19:00:00Z,FINISHED,298,Girona FC,80,RCD Espanyol de Barcelona,0,0,D,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 544274,La Liga,2025/26,7,2025-09-27T12:00:00Z,FINISHED,82,Getafe CF,88,Levante UD,1,1,D,Coliseum,Getafe,Spanien,40.30571,-3.73295
 544271,La Liga,2025/26,7,2025-09-27T14:15:00Z,FINISHED,78,Club Atlético de Madrid,86,Real Madrid CF,5,2,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
-544276,La Liga,2025/26,7,2025-09-27T16:30:00Z,FINISHED,89,RCD Mallorca,263,Deportivo Alavés,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
-544277,La Liga,2025/26,7,2025-09-27T19:00:00Z,FINISHED,94,Villarreal CF,77,Athletic Club,1,0,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544276,La Liga,2025/26,7,2025-09-27T16:30:00Z,FINISHED,89,RCD Mallorca,263,Deportivo Alavés,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
+544277,La Liga,2025/26,7,2025-09-27T19:00:00Z,FINISHED,94,Villarreal CF,77,Athletic Club,1,0,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544275,La Liga,2025/26,7,2025-09-28T12:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,559,Sevilla FC,0,1,A,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 544278,La Liga,2025/26,7,2025-09-28T14:15:00Z,FINISHED,285,Elche CF,558,RC Celta de Vigo,2,1,H,Estadio Manuel Martínez Valero,Elche,Spanien,38.26218,-0.70107
 544272,La Liga,2025/26,7,2025-09-28T16:30:00Z,FINISHED,81,FC Barcelona,92,Real Sociedad de Fútbol,2,1,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
@@ -2895,32 +2895,32 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544281,La Liga,2025/26,8,2025-10-05T12:00:00Z,FINISHED,263,Deportivo Alavés,285,Elche CF,3,1,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 544286,La Liga,2025/26,8,2025-10-05T14:15:00Z,FINISHED,559,Sevilla FC,81,FC Barcelona,4,1,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 544287,La Liga,2025/26,8,2025-10-05T16:30:00Z,FINISHED,80,RCD Espanyol de Barcelona,90,Real Betis Balompié,1,2,A,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
-544290,La Liga,2025/26,8,2025-10-05T16:30:00Z,FINISHED,92,Real Sociedad de Fútbol,87,Rayo Vallecano de Madrid,0,1,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544290,La Liga,2025/26,8,2025-10-05T16:30:00Z,FINISHED,92,Real Sociedad de Fútbol,87,Rayo Vallecano de Madrid,0,1,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544285,La Liga,2025/26,8,2025-10-05T19:00:00Z,FINISHED,558,RC Celta de Vigo,78,Club Atlético de Madrid,1,1,D,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 544299,La Liga,2025/26,9,2025-10-17T19:00:00Z,FINISHED,1048,Real Oviedo,80,RCD Espanyol de Barcelona,0,2,A,Estadio Nuevo Carlos Tartiere,Oviedo,Spanien,43.36029,-5.84476
 544300,La Liga,2025/26,9,2025-10-18T12:00:00Z,FINISHED,559,Sevilla FC,89,RCD Mallorca,1,3,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 544293,La Liga,2025/26,9,2025-10-18T14:15:00Z,FINISHED,81,FC Barcelona,298,Girona FC,2,1,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
-544298,La Liga,2025/26,9,2025-10-18T16:30:00Z,FINISHED,94,Villarreal CF,90,Real Betis Balompié,2,2,D,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544298,La Liga,2025/26,9,2025-10-18T16:30:00Z,FINISHED,94,Villarreal CF,90,Real Betis Balompié,2,2,D,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544292,La Liga,2025/26,9,2025-10-18T19:00:00Z,FINISHED,78,Club Atlético de Madrid,79,CA Osasuna,1,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 544297,La Liga,2025/26,9,2025-10-19T12:00:00Z,FINISHED,285,Elche CF,77,Athletic Club,0,0,D,Estadio Manuel Martínez Valero,Elche,Spanien,38.26218,-0.70107
 544294,La Liga,2025/26,9,2025-10-19T14:15:00Z,FINISHED,558,RC Celta de Vigo,92,Real Sociedad de Fútbol,1,1,D,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 544296,La Liga,2025/26,9,2025-10-19T16:30:00Z,FINISHED,88,Levante UD,87,Rayo Vallecano de Madrid,0,3,A,Estadio Ciudad de Valencia,Valencia,Spanien,39.47391,-0.37966
 544295,La Liga,2025/26,9,2025-10-19T19:00:00Z,FINISHED,82,Getafe CF,86,Real Madrid CF,0,1,A,Coliseum,Getafe,Spanien,40.30571,-3.73295
 544291,La Liga,2025/26,9,2025-10-20T19:00:00Z,FINISHED,263,Deportivo Alavés,95,Valencia CF,0,0,D,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
-544303,La Liga,2025/26,10,2025-10-24T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,559,Sevilla FC,2,1,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544303,La Liga,2025/26,10,2025-10-24T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,559,Sevilla FC,2,1,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544302,La Liga,2025/26,10,2025-10-25T12:00:00Z,FINISHED,298,Girona FC,1048,Real Oviedo,3,3,D,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 544309,La Liga,2025/26,10,2025-10-25T14:15:00Z,FINISHED,80,RCD Espanyol de Barcelona,285,Elche CF,1,0,H,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 544301,La Liga,2025/26,10,2025-10-25T16:30:00Z,FINISHED,77,Athletic Club,82,Getafe CF,0,1,A,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 544304,La Liga,2025/26,10,2025-10-25T19:00:00Z,FINISHED,95,Valencia CF,94,Villarreal CF,0,2,A,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
-544310,La Liga,2025/26,10,2025-10-26T13:00:00Z,FINISHED,89,RCD Mallorca,88,Levante UD,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544310,La Liga,2025/26,10,2025-10-26T13:00:00Z,FINISHED,89,RCD Mallorca,88,Levante UD,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544307,La Liga,2025/26,10,2025-10-26T15:15:00Z,FINISHED,86,Real Madrid CF,81,FC Barcelona,2,1,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 544308,La Liga,2025/26,10,2025-10-26T17:30:00Z,FINISHED,79,CA Osasuna,558,RC Celta de Vigo,2,3,A,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 544305,La Liga,2025/26,10,2025-10-26T20:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,263,Deportivo Alavés,1,0,H,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 544306,La Liga,2025/26,10,2025-10-27T20:00:00Z,FINISHED,90,Real Betis Balompié,78,Club Atlético de Madrid,0,2,A,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 544315,La Liga,2025/26,11,2025-10-31T20:00:00Z,FINISHED,82,Getafe CF,298,Girona FC,2,1,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
-544320,La Liga,2025/26,11,2025-11-01T13:00:00Z,FINISHED,94,Villarreal CF,87,Rayo Vallecano de Madrid,4,0,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544320,La Liga,2025/26,11,2025-11-01T13:00:00Z,FINISHED,94,Villarreal CF,87,Rayo Vallecano de Madrid,4,0,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544312,La Liga,2025/26,11,2025-11-01T15:15:00Z,FINISHED,78,Club Atlético de Madrid,559,Sevilla FC,3,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
-544317,La Liga,2025/26,11,2025-11-01T17:30:00Z,FINISHED,92,Real Sociedad de Fútbol,77,Athletic Club,3,2,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544317,La Liga,2025/26,11,2025-11-01T17:30:00Z,FINISHED,92,Real Sociedad de Fútbol,77,Athletic Club,3,2,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544316,La Liga,2025/26,11,2025-11-01T20:00:00Z,FINISHED,86,Real Madrid CF,95,Valencia CF,4,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 544318,La Liga,2025/26,11,2025-11-02T13:00:00Z,FINISHED,88,Levante UD,558,RC Celta de Vigo,1,2,A,Estadio Ciudad de Valencia,Valencia,Spanien,39.47391,-0.37966
 544311,La Liga,2025/26,11,2025-11-02T15:15:00Z,FINISHED,263,Deportivo Alavés,80,RCD Espanyol de Barcelona,2,1,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
@@ -2935,24 +2935,24 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544321,La Liga,2025/26,12,2025-11-09T13:00:00Z,FINISHED,77,Athletic Club,1048,Real Oviedo,1,0,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 544325,La Liga,2025/26,12,2025-11-09T15:15:00Z,FINISHED,87,Rayo Vallecano de Madrid,86,Real Madrid CF,0,0,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 544328,La Liga,2025/26,12,2025-11-09T17:30:00Z,FINISHED,95,Valencia CF,90,Real Betis Balompié,1,1,D,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
-544329,La Liga,2025/26,12,2025-11-09T17:30:00Z,FINISHED,89,RCD Mallorca,82,Getafe CF,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544329,La Liga,2025/26,12,2025-11-09T17:30:00Z,FINISHED,89,RCD Mallorca,82,Getafe CF,1,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544327,La Liga,2025/26,12,2025-11-09T20:00:00Z,FINISHED,558,RC Celta de Vigo,81,FC Barcelona,2,4,A,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 544339,La Liga,2025/26,13,2025-11-21T20:00:00Z,FINISHED,95,Valencia CF,88,Levante UD,1,0,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 544331,La Liga,2025/26,13,2025-11-22T13:00:00Z,FINISHED,263,Deportivo Alavés,558,RC Celta de Vigo,0,1,A,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 544337,La Liga,2025/26,13,2025-11-22T15:15:00Z,FINISHED,81,FC Barcelona,77,Athletic Club,4,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 544335,La Liga,2025/26,13,2025-11-22T17:30:00Z,FINISHED,79,CA Osasuna,92,Real Sociedad de Fútbol,1,3,A,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
-544340,La Liga,2025/26,13,2025-11-22T20:00:00Z,FINISHED,94,Villarreal CF,89,RCD Mallorca,2,1,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544340,La Liga,2025/26,13,2025-11-22T20:00:00Z,FINISHED,94,Villarreal CF,89,RCD Mallorca,2,1,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544336,La Liga,2025/26,13,2025-11-23T13:00:00Z,FINISHED,1048,Real Oviedo,87,Rayo Vallecano de Madrid,0,0,D,Estadio Nuevo Carlos Tartiere,Oviedo,Spanien,43.36029,-5.84476
 544332,La Liga,2025/26,13,2025-11-23T15:15:00Z,FINISHED,90,Real Betis Balompié,298,Girona FC,1,1,D,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 544338,La Liga,2025/26,13,2025-11-23T17:30:00Z,FINISHED,82,Getafe CF,78,Club Atlético de Madrid,0,1,A,Coliseum,Getafe,Spanien,40.30571,-3.73295
 544333,La Liga,2025/26,13,2025-11-23T20:00:00Z,FINISHED,285,Elche CF,86,Real Madrid CF,2,2,D,Estadio Manuel Martínez Valero,Elche,Spanien,38.26218,-0.70107
 544334,La Liga,2025/26,13,2025-11-24T20:00:00Z,FINISHED,80,RCD Espanyol de Barcelona,559,Sevilla FC,2,1,H,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 544350,La Liga,2025/26,14,2025-11-28T20:00:00Z,FINISHED,82,Getafe CF,285,Elche CF,1,0,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
-544344,La Liga,2025/26,14,2025-11-29T13:00:00Z,FINISHED,89,RCD Mallorca,79,CA Osasuna,2,2,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544344,La Liga,2025/26,14,2025-11-29T13:00:00Z,FINISHED,89,RCD Mallorca,79,CA Osasuna,2,2,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544347,La Liga,2025/26,14,2025-11-29T15:15:00Z,FINISHED,81,FC Barcelona,263,Deportivo Alavés,3,1,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 544348,La Liga,2025/26,14,2025-11-29T17:30:00Z,FINISHED,88,Levante UD,77,Athletic Club,0,2,A,Estadio Ciudad de Valencia,Valencia,Spanien,39.47391,-0.37966
 544341,La Liga,2025/26,14,2025-11-29T20:00:00Z,FINISHED,78,Club Atlético de Madrid,1048,Real Oviedo,2,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
-544346,La Liga,2025/26,14,2025-11-30T13:00:00Z,FINISHED,92,Real Sociedad de Fútbol,94,Villarreal CF,2,3,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544346,La Liga,2025/26,14,2025-11-30T13:00:00Z,FINISHED,92,Real Sociedad de Fútbol,94,Villarreal CF,2,3,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544349,La Liga,2025/26,14,2025-11-30T15:15:00Z,FINISHED,559,Sevilla FC,90,Real Betis Balompié,0,2,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 544342,La Liga,2025/26,14,2025-11-30T17:30:00Z,FINISHED,558,RC Celta de Vigo,80,RCD Espanyol de Barcelona,0,1,A,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 544343,La Liga,2025/26,14,2025-11-30T20:00:00Z,FINISHED,298,Girona FC,86,Real Madrid CF,1,1,D,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
@@ -2960,7 +2960,7 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544395,La Liga,2025/26,19,2025-12-02T20:00:00Z,FINISHED,81,FC Barcelona,78,Club Atlético de Madrid,3,1,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 544391,La Liga,2025/26,19,2025-12-03T18:00:00Z,FINISHED,77,Athletic Club,86,Real Madrid CF,0,3,A,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 544359,La Liga,2025/26,15,2025-12-05T20:00:00Z,FINISHED,1048,Real Oviedo,89,RCD Mallorca,0,0,D,Estadio Nuevo Carlos Tartiere,Oviedo,Spanien,43.36029,-5.84476
-544357,La Liga,2025/26,15,2025-12-06T13:00:00Z,FINISHED,94,Villarreal CF,82,Getafe CF,2,0,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544357,La Liga,2025/26,15,2025-12-06T13:00:00Z,FINISHED,94,Villarreal CF,82,Getafe CF,2,0,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544351,La Liga,2025/26,15,2025-12-06T15:15:00Z,FINISHED,263,Deportivo Alavés,92,Real Sociedad de Fútbol,1,0,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 544355,La Liga,2025/26,15,2025-12-06T17:30:00Z,FINISHED,90,Real Betis Balompié,81,FC Barcelona,3,5,A,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 544352,La Liga,2025/26,15,2025-12-06T20:00:00Z,FINISHED,77,Athletic Club,78,Club Atlético de Madrid,1,0,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
@@ -2969,9 +2969,9 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544354,La Liga,2025/26,15,2025-12-07T17:30:00Z,FINISHED,80,RCD Espanyol de Barcelona,87,Rayo Vallecano de Madrid,1,0,H,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 544356,La Liga,2025/26,15,2025-12-07T20:00:00Z,FINISHED,86,Real Madrid CF,558,RC Celta de Vigo,0,2,A,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 544358,La Liga,2025/26,15,2025-12-08T20:00:00Z,FINISHED,79,CA Osasuna,88,Levante UD,2,0,H,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
-544369,La Liga,2025/26,16,2025-12-12T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,298,Girona FC,1,2,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544369,La Liga,2025/26,16,2025-12-12T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,298,Girona FC,1,2,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544362,La Liga,2025/26,16,2025-12-13T13:00:00Z,FINISHED,78,Club Atlético de Madrid,95,Valencia CF,2,1,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
-544367,La Liga,2025/26,16,2025-12-13T15:15:00Z,FINISHED,89,RCD Mallorca,285,Elche CF,3,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544367,La Liga,2025/26,16,2025-12-13T15:15:00Z,FINISHED,89,RCD Mallorca,285,Elche CF,3,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544363,La Liga,2025/26,16,2025-12-13T17:30:00Z,FINISHED,81,FC Barcelona,79,CA Osasuna,2,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 544368,La Liga,2025/26,16,2025-12-13T20:00:00Z,FINISHED,82,Getafe CF,80,RCD Espanyol de Barcelona,0,1,A,Coliseum,Getafe,Spanien,40.30571,-3.73295
 544370,La Liga,2025/26,16,2025-12-14T13:00:00Z,FINISHED,559,Sevilla FC,1048,Real Oviedo,4,0,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
@@ -2984,7 +2984,7 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544376,La Liga,2025/26,17,2025-12-20T17:30:00Z,FINISHED,79,CA Osasuna,263,Deportivo Alavés,3,0,H,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 544375,La Liga,2025/26,17,2025-12-20T20:00:00Z,FINISHED,86,Real Madrid CF,559,Sevilla FC,2,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 544377,La Liga,2025/26,17,2025-12-21T13:00:00Z,FINISHED,298,Girona FC,78,Club Atlético de Madrid,0,3,A,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
-544378,La Liga,2025/26,17,2025-12-21T15:15:00Z,FINISHED,94,Villarreal CF,81,FC Barcelona,0,2,A,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544378,La Liga,2025/26,17,2025-12-21T15:15:00Z,FINISHED,94,Villarreal CF,81,FC Barcelona,0,2,A,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544373,La Liga,2025/26,17,2025-12-21T17:30:00Z,FINISHED,285,Elche CF,87,Rayo Vallecano de Madrid,4,0,H,Estadio Manuel Martínez Valero,Elche,Spanien,38.26218,-0.70107
 544372,La Liga,2025/26,17,2025-12-21T20:00:00Z,FINISHED,90,Real Betis Balompié,82,Getafe CF,4,0,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 544371,La Liga,2025/26,17,2025-12-22T20:00:00Z,FINISHED,77,Athletic Club,80,RCD Espanyol de Barcelona,1,2,A,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
@@ -2996,11 +2996,11 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544390,La Liga,2025/26,18,2026-01-04T13:00:00Z,FINISHED,559,Sevilla FC,88,Levante UD,0,3,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 544387,La Liga,2025/26,18,2026-01-04T15:15:00Z,FINISHED,86,Real Madrid CF,90,Real Betis Balompié,5,1,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 544381,La Liga,2025/26,18,2026-01-04T17:30:00Z,FINISHED,263,Deportivo Alavés,1048,Real Oviedo,1,1,D,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
-544389,La Liga,2025/26,18,2026-01-04T17:30:00Z,FINISHED,89,RCD Mallorca,298,Girona FC,1,2,A,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
-544385,La Liga,2025/26,18,2026-01-04T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,78,Club Atlético de Madrid,1,1,D,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544389,La Liga,2025/26,18,2026-01-04T17:30:00Z,FINISHED,89,RCD Mallorca,298,Girona FC,1,2,A,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
+544385,La Liga,2025/26,18,2026-01-04T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,78,Club Atlético de Madrid,1,1,D,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544392,La Liga,2025/26,19,2026-01-09T20:00:00Z,FINISHED,82,Getafe CF,92,Real Sociedad de Fútbol,1,2,A,Coliseum,Getafe,Spanien,40.30571,-3.73295
 544396,La Liga,2025/26,19,2026-01-10T13:00:00Z,FINISHED,1048,Real Oviedo,90,Real Betis Balompié,1,1,D,Estadio Nuevo Carlos Tartiere,Oviedo,Spanien,43.36029,-5.84476
-544394,La Liga,2025/26,19,2026-01-10T15:15:00Z,FINISHED,94,Villarreal CF,263,Deportivo Alavés,3,1,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544394,La Liga,2025/26,19,2026-01-10T15:15:00Z,FINISHED,94,Villarreal CF,263,Deportivo Alavés,3,1,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544393,La Liga,2025/26,19,2026-01-10T17:30:00Z,FINISHED,298,Girona FC,79,CA Osasuna,1,0,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 544398,La Liga,2025/26,19,2026-01-10T20:00:00Z,FINISHED,95,Valencia CF,285,Elche CF,1,1,D,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 544400,La Liga,2025/26,19,2026-01-11T13:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,89,RCD Mallorca,2,1,H,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
@@ -3008,22 +3008,22 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544397,La Liga,2025/26,19,2026-01-12T20:00:00Z,FINISHED,559,Sevilla FC,558,RC Celta de Vigo,0,1,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 544404,La Liga,2025/26,20,2026-01-16T20:00:00Z,FINISHED,80,RCD Espanyol de Barcelona,298,Girona FC,0,2,A,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 544410,La Liga,2025/26,20,2026-01-17T13:00:00Z,FINISHED,86,Real Madrid CF,88,Levante UD,2,0,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
-544408,La Liga,2025/26,20,2026-01-17T15:15:00Z,FINISHED,89,RCD Mallorca,77,Athletic Club,3,2,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544408,La Liga,2025/26,20,2026-01-17T15:15:00Z,FINISHED,89,RCD Mallorca,77,Athletic Club,3,2,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544406,La Liga,2025/26,20,2026-01-17T17:30:00Z,FINISHED,79,CA Osasuna,1048,Real Oviedo,3,2,H,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 544401,La Liga,2025/26,20,2026-01-17T20:00:00Z,FINISHED,90,Real Betis Balompié,94,Villarreal CF,2,0,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 544405,La Liga,2025/26,20,2026-01-18T13:00:00Z,FINISHED,82,Getafe CF,95,Valencia CF,0,1,A,Coliseum,Getafe,Spanien,40.30571,-3.73295
 544407,La Liga,2025/26,20,2026-01-18T15:15:00Z,FINISHED,78,Club Atlético de Madrid,263,Deportivo Alavés,1,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 544402,La Liga,2025/26,20,2026-01-18T17:30:00Z,FINISHED,558,RC Celta de Vigo,87,Rayo Vallecano de Madrid,3,0,H,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
-544409,La Liga,2025/26,20,2026-01-18T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,81,FC Barcelona,2,1,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544409,La Liga,2025/26,20,2026-01-18T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,81,FC Barcelona,2,1,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544403,La Liga,2025/26,20,2026-01-19T20:00:00Z,FINISHED,285,Elche CF,559,Sevilla FC,2,2,D,Estadio Manuel Martínez Valero,Elche,Spanien,38.26218,-0.70107
 544416,La Liga,2025/26,21,2026-01-23T20:00:00Z,FINISHED,88,Levante UD,285,Elche CF,3,2,H,Estadio Ciudad de Valencia,Valencia,Spanien,39.47391,-0.37966
 544419,La Liga,2025/26,21,2026-01-24T13:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,79,CA Osasuna,1,3,A,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 544417,La Liga,2025/26,21,2026-01-24T15:15:00Z,FINISHED,95,Valencia CF,80,RCD Espanyol de Barcelona,3,2,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 544414,La Liga,2025/26,21,2026-01-24T17:30:00Z,FINISHED,559,Sevilla FC,77,Athletic Club,2,1,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
-544420,La Liga,2025/26,21,2026-01-24T20:00:00Z,FINISHED,94,Villarreal CF,86,Real Madrid CF,0,2,A,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544420,La Liga,2025/26,21,2026-01-24T20:00:00Z,FINISHED,94,Villarreal CF,86,Real Madrid CF,0,2,A,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544412,La Liga,2025/26,21,2026-01-25T13:00:00Z,FINISHED,78,Club Atlético de Madrid,89,RCD Mallorca,3,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 544413,La Liga,2025/26,21,2026-01-25T15:15:00Z,FINISHED,81,FC Barcelona,1048,Real Oviedo,3,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
-544415,La Liga,2025/26,21,2026-01-25T17:30:00Z,FINISHED,92,Real Sociedad de Fútbol,558,RC Celta de Vigo,3,1,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544415,La Liga,2025/26,21,2026-01-25T17:30:00Z,FINISHED,92,Real Sociedad de Fútbol,558,RC Celta de Vigo,3,1,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544411,La Liga,2025/26,21,2026-01-25T20:00:00Z,FINISHED,263,Deportivo Alavés,90,Real Betis Balompié,2,1,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 544418,La Liga,2025/26,21,2026-01-26T20:00:00Z,FINISHED,298,Girona FC,82,Getafe CF,1,1,D,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 544425,La Liga,2025/26,22,2026-01-30T20:00:00Z,FINISHED,80,RCD Espanyol de Barcelona,263,Deportivo Alavés,1,2,A,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
@@ -3035,16 +3035,16 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544422,La Liga,2025/26,22,2026-02-01T15:15:00Z,FINISHED,90,Real Betis Balompié,95,Valencia CF,2,1,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 544428,La Liga,2025/26,22,2026-02-01T17:30:00Z,FINISHED,82,Getafe CF,558,RC Celta de Vigo,0,0,D,Coliseum,Getafe,Spanien,40.30571,-3.73295
 544421,La Liga,2025/26,22,2026-02-01T20:00:00Z,FINISHED,77,Athletic Club,92,Real Sociedad de Fútbol,1,1,D,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
-544423,La Liga,2025/26,22,2026-02-02T20:00:00Z,FINISHED,89,RCD Mallorca,559,Sevilla FC,4,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544423,La Liga,2025/26,22,2026-02-02T20:00:00Z,FINISHED,89,RCD Mallorca,559,Sevilla FC,4,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544435,La Liga,2025/26,23,2026-02-06T20:00:00Z,FINISHED,558,RC Celta de Vigo,79,CA Osasuna,1,2,A,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 544434,La Liga,2025/26,23,2026-02-07T15:15:00Z,FINISHED,81,FC Barcelona,89,RCD Mallorca,3,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
-544436,La Liga,2025/26,23,2026-02-07T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,285,Elche CF,3,1,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544436,La Liga,2025/26,23,2026-02-07T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,285,Elche CF,3,1,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544431,La Liga,2025/26,23,2026-02-08T13:00:00Z,FINISHED,263,Deportivo Alavés,82,Getafe CF,0,2,A,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 544432,La Liga,2025/26,23,2026-02-08T15:15:00Z,FINISHED,77,Athletic Club,88,Levante UD,4,2,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 544438,La Liga,2025/26,23,2026-02-08T15:15:00Z,FINISHED,559,Sevilla FC,298,Girona FC,1,1,D,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 544433,La Liga,2025/26,23,2026-02-08T17:30:00Z,FINISHED,78,Club Atlético de Madrid,90,Real Betis Balompié,0,1,A,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 544439,La Liga,2025/26,23,2026-02-08T20:00:00Z,FINISHED,95,Valencia CF,86,Real Madrid CF,0,2,A,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
-544437,La Liga,2025/26,23,2026-02-09T20:00:00Z,FINISHED,94,Villarreal CF,80,RCD Espanyol de Barcelona,4,1,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544437,La Liga,2025/26,23,2026-02-09T20:00:00Z,FINISHED,94,Villarreal CF,80,RCD Espanyol de Barcelona,4,1,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544441,La Liga,2025/26,24,2026-02-13T20:00:00Z,FINISHED,285,Elche CF,79,CA Osasuna,0,0,D,Estadio Manuel Martínez Valero,Elche,Spanien,38.26218,-0.70107
 544450,La Liga,2025/26,24,2026-02-14T13:00:00Z,FINISHED,80,RCD Espanyol de Barcelona,558,RC Celta de Vigo,2,2,D,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 544442,La Liga,2025/26,24,2026-02-14T15:15:00Z,FINISHED,82,Getafe CF,94,Villarreal CF,2,1,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
@@ -3053,23 +3053,23 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544446,La Liga,2025/26,24,2026-02-15T13:00:00Z,FINISHED,1048,Real Oviedo,77,Athletic Club,1,2,A,Estadio Nuevo Carlos Tartiere,Oviedo,Spanien,43.36029,-5.84476
 544447,La Liga,2025/26,24,2026-02-15T15:15:00Z,FINISHED,87,Rayo Vallecano de Madrid,78,Club Atlético de Madrid,3,0,H,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 544443,La Liga,2025/26,24,2026-02-15T17:30:00Z,FINISHED,88,Levante UD,95,Valencia CF,0,2,A,Estadio Ciudad de Valencia,Valencia,Spanien,39.47391,-0.37966
-544449,La Liga,2025/26,24,2026-02-15T20:00:00Z,FINISHED,89,RCD Mallorca,90,Real Betis Balompié,1,2,A,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544449,La Liga,2025/26,24,2026-02-15T20:00:00Z,FINISHED,89,RCD Mallorca,90,Real Betis Balompié,1,2,A,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544448,La Liga,2025/26,24,2026-02-16T20:00:00Z,FINISHED,298,Girona FC,81,FC Barcelona,2,1,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 544364,La Liga,2025/26,16,2026-02-18T19:00:00Z,FINISHED,88,Levante UD,94,Villarreal CF,0,1,A,Estadio Ciudad de Valencia,Valencia,Spanien,39.47391,-0.37966
 544452,La Liga,2025/26,25,2026-02-20T20:00:00Z,FINISHED,77,Athletic Club,285,Elche CF,2,1,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
-544460,La Liga,2025/26,25,2026-02-21T13:00:00Z,FINISHED,92,Real Sociedad de Fútbol,1048,Real Oviedo,3,3,D,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544460,La Liga,2025/26,25,2026-02-21T13:00:00Z,FINISHED,92,Real Sociedad de Fútbol,1048,Real Oviedo,3,3,D,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544455,La Liga,2025/26,25,2026-02-21T15:15:00Z,FINISHED,90,Real Betis Balompié,87,Rayo Vallecano de Madrid,1,1,D,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 544458,La Liga,2025/26,25,2026-02-21T17:30:00Z,FINISHED,79,CA Osasuna,86,Real Madrid CF,2,1,H,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 544453,La Liga,2025/26,25,2026-02-21T20:00:00Z,FINISHED,78,Club Atlético de Madrid,80,RCD Espanyol de Barcelona,4,2,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 544457,La Liga,2025/26,25,2026-02-22T13:00:00Z,FINISHED,82,Getafe CF,559,Sevilla FC,0,1,A,Coliseum,Getafe,Spanien,40.30571,-3.73295
 544454,La Liga,2025/26,25,2026-02-22T15:15:00Z,FINISHED,81,FC Barcelona,88,Levante UD,3,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 544456,La Liga,2025/26,25,2026-02-22T17:30:00Z,FINISHED,558,RC Celta de Vigo,89,RCD Mallorca,2,0,H,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
-544459,La Liga,2025/26,25,2026-02-22T20:00:00Z,FINISHED,94,Villarreal CF,95,Valencia CF,2,1,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544459,La Liga,2025/26,25,2026-02-22T20:00:00Z,FINISHED,94,Villarreal CF,95,Valencia CF,2,1,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544451,La Liga,2025/26,25,2026-02-23T20:00:00Z,FINISHED,263,Deportivo Alavés,298,Girona FC,2,2,D,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 544465,La Liga,2025/26,26,2026-02-27T20:00:00Z,FINISHED,88,Levante UD,263,Deportivo Alavés,2,0,H,Estadio Ciudad de Valencia,Valencia,Spanien,39.47391,-0.37966
 544466,La Liga,2025/26,26,2026-02-28T13:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,77,Athletic Club,1,1,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 544461,La Liga,2025/26,26,2026-02-28T15:15:00Z,FINISHED,81,FC Barcelona,94,Villarreal CF,4,1,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
-544464,La Liga,2025/26,26,2026-02-28T17:30:00Z,FINISHED,89,RCD Mallorca,92,Real Sociedad de Fútbol,0,1,A,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544464,La Liga,2025/26,26,2026-02-28T17:30:00Z,FINISHED,89,RCD Mallorca,92,Real Sociedad de Fútbol,0,1,A,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544467,La Liga,2025/26,26,2026-02-28T20:00:00Z,FINISHED,1048,Real Oviedo,78,Club Atlético de Madrid,0,1,A,Estadio Nuevo Carlos Tartiere,Oviedo,Spanien,43.36029,-5.84476
 544463,La Liga,2025/26,26,2026-03-01T13:00:00Z,FINISHED,285,Elche CF,80,RCD Espanyol de Barcelona,2,2,D,Estadio Manuel Martínez Valero,Elche,Spanien,38.26218,-0.70107
 544470,La Liga,2025/26,26,2026-03-01T15:15:00Z,FINISHED,95,Valencia CF,79,CA Osasuna,1,0,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
@@ -3082,7 +3082,7 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544478,La Liga,2025/26,27,2026-03-07T15:15:00Z,FINISHED,88,Levante UD,298,Girona FC,1,1,D,Estadio Ciudad de Valencia,Valencia,Spanien,39.47391,-0.37966
 544472,La Liga,2025/26,27,2026-03-07T17:30:00Z,FINISHED,78,Club Atlético de Madrid,92,Real Sociedad de Fútbol,3,2,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 544471,La Liga,2025/26,27,2026-03-07T20:00:00Z,FINISHED,77,Athletic Club,81,FC Barcelona,0,1,A,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
-544477,La Liga,2025/26,27,2026-03-08T13:00:00Z,FINISHED,94,Villarreal CF,285,Elche CF,2,1,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544477,La Liga,2025/26,27,2026-03-08T13:00:00Z,FINISHED,94,Villarreal CF,285,Elche CF,2,1,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544476,La Liga,2025/26,27,2026-03-08T15:15:00Z,FINISHED,82,Getafe CF,90,Real Betis Balompié,2,0,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
 544480,La Liga,2025/26,27,2026-03-08T17:30:00Z,FINISHED,559,Sevilla FC,87,Rayo Vallecano de Madrid,1,1,D,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 544475,La Liga,2025/26,27,2026-03-08T20:00:00Z,FINISHED,95,Valencia CF,263,Deportivo Alavés,3,2,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
@@ -3092,12 +3092,12 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544482,La Liga,2025/26,28,2026-03-14T15:15:00Z,FINISHED,78,Club Atlético de Madrid,82,Getafe CF,1,0,H,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 544485,La Liga,2025/26,28,2026-03-14T17:30:00Z,FINISHED,1048,Real Oviedo,95,Valencia CF,1,0,H,Estadio Nuevo Carlos Tartiere,Oviedo,Spanien,43.36029,-5.84476
 544487,La Liga,2025/26,28,2026-03-14T20:00:00Z,FINISHED,86,Real Madrid CF,285,Elche CF,4,1,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
-544488,La Liga,2025/26,28,2026-03-15T13:00:00Z,FINISHED,89,RCD Mallorca,80,RCD Espanyol de Barcelona,2,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544488,La Liga,2025/26,28,2026-03-15T13:00:00Z,FINISHED,89,RCD Mallorca,80,RCD Espanyol de Barcelona,2,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544483,La Liga,2025/26,28,2026-03-15T15:15:00Z,FINISHED,81,FC Barcelona,559,Sevilla FC,5,2,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 544484,La Liga,2025/26,28,2026-03-15T17:30:00Z,FINISHED,90,Real Betis Balompié,558,RC Celta de Vigo,1,1,D,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
-544490,La Liga,2025/26,28,2026-03-15T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,79,CA Osasuna,3,1,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544490,La Liga,2025/26,28,2026-03-15T20:00:00Z,FINISHED,92,Real Sociedad de Fútbol,79,CA Osasuna,3,1,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544489,La Liga,2025/26,28,2026-03-16T20:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,88,Levante UD,1,1,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
-544500,La Liga,2025/26,29,2026-03-20T20:00:00Z,FINISHED,94,Villarreal CF,92,Real Sociedad de Fútbol,3,1,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544500,La Liga,2025/26,29,2026-03-20T20:00:00Z,FINISHED,94,Villarreal CF,92,Real Sociedad de Fútbol,3,1,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544493,La Liga,2025/26,29,2026-03-21T13:00:00Z,FINISHED,285,Elche CF,89,RCD Mallorca,2,1,H,Estadio Manuel Martínez Valero,Elche,Spanien,38.26218,-0.70107
 544494,La Liga,2025/26,29,2026-03-21T15:15:00Z,FINISHED,80,RCD Espanyol de Barcelona,82,Getafe CF,1,2,A,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 544495,La Liga,2025/26,29,2026-03-21T17:30:00Z,FINISHED,88,Levante UD,1048,Real Oviedo,4,2,H,Estadio Ciudad de Valencia,Valencia,Spanien,39.47391,-0.37966
@@ -3108,8 +3108,8 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544491,La Liga,2025/26,29,2026-03-22T17:30:00Z,FINISHED,77,Athletic Club,90,Real Betis Balompié,2,1,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 544498,La Liga,2025/26,29,2026-03-22T20:00:00Z,FINISHED,86,Real Madrid CF,78,Club Atlético de Madrid,3,2,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 544509,La Liga,2025/26,30,2026-04-03T19:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,285,Elche CF,1,0,H,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
-544510,La Liga,2025/26,30,2026-04-04T12:00:00Z,FINISHED,92,Real Sociedad de Fútbol,88,Levante UD,2,0,H,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
-544505,La Liga,2025/26,30,2026-04-04T14:15:00Z,FINISHED,89,RCD Mallorca,86,Real Madrid CF,2,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544510,La Liga,2025/26,30,2026-04-04T12:00:00Z,FINISHED,92,Real Sociedad de Fútbol,88,Levante UD,2,0,H,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
+544505,La Liga,2025/26,30,2026-04-04T14:15:00Z,FINISHED,89,RCD Mallorca,86,Real Madrid CF,2,1,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544503,La Liga,2025/26,30,2026-04-04T16:30:00Z,FINISHED,90,Real Betis Balompié,80,RCD Espanyol de Barcelona,0,0,D,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 544502,La Liga,2025/26,30,2026-04-04T19:00:00Z,FINISHED,78,Club Atlético de Madrid,81,FC Barcelona,1,2,A,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
 544507,La Liga,2025/26,30,2026-04-05T12:00:00Z,FINISHED,82,Getafe CF,77,Athletic Club,2,0,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
@@ -3118,21 +3118,21 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544501,La Liga,2025/26,30,2026-04-05T19:00:00Z,FINISHED,263,Deportivo Alavés,79,CA Osasuna,2,2,D,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 544504,La Liga,2025/26,30,2026-04-06T19:00:00Z,FINISHED,298,Girona FC,94,Villarreal CF,1,0,H,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 544520,La Liga,2025/26,31,2026-04-10T19:00:00Z,FINISHED,86,Real Madrid CF,298,Girona FC,1,1,D,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
-544516,La Liga,2025/26,31,2026-04-11T12:00:00Z,FINISHED,92,Real Sociedad de Fútbol,263,Deportivo Alavés,3,3,D,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544516,La Liga,2025/26,31,2026-04-11T12:00:00Z,FINISHED,92,Real Sociedad de Fútbol,263,Deportivo Alavés,3,3,D,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544514,La Liga,2025/26,31,2026-04-11T14:15:00Z,FINISHED,285,Elche CF,95,Valencia CF,1,0,H,Estadio Manuel Martínez Valero,Elche,Spanien,38.26218,-0.70107
 544512,La Liga,2025/26,31,2026-04-11T16:30:00Z,FINISHED,81,FC Barcelona,80,RCD Espanyol de Barcelona,4,1,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 544517,La Liga,2025/26,31,2026-04-11T19:00:00Z,FINISHED,559,Sevilla FC,78,Club Atlético de Madrid,2,1,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 544518,La Liga,2025/26,31,2026-04-12T12:00:00Z,FINISHED,79,CA Osasuna,90,Real Betis Balompié,1,1,D,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
-544515,La Liga,2025/26,31,2026-04-12T14:15:00Z,FINISHED,89,RCD Mallorca,87,Rayo Vallecano de Madrid,3,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544515,La Liga,2025/26,31,2026-04-12T14:15:00Z,FINISHED,89,RCD Mallorca,87,Rayo Vallecano de Madrid,3,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544513,La Liga,2025/26,31,2026-04-12T16:30:00Z,FINISHED,558,RC Celta de Vigo,1048,Real Oviedo,0,3,A,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 544511,La Liga,2025/26,31,2026-04-12T19:00:00Z,FINISHED,77,Athletic Club,94,Villarreal CF,1,2,A,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 544519,La Liga,2025/26,31,2026-04-13T19:00:00Z,FINISHED,88,Levante UD,82,Getafe CF,1,0,H,Estadio Ciudad de Valencia,Valencia,Spanien,39.47391,-0.37966
 544531,La Liga,2025/26,33,2026-04-21T17:00:00Z,FINISHED,77,Athletic Club,79,CA Osasuna,1,0,H,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
-544534,La Liga,2025/26,33,2026-04-21T17:00:00Z,FINISHED,89,RCD Mallorca,95,Valencia CF,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544534,La Liga,2025/26,33,2026-04-21T17:00:00Z,FINISHED,89,RCD Mallorca,95,Valencia CF,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544536,La Liga,2025/26,33,2026-04-21T19:30:00Z,FINISHED,86,Real Madrid CF,263,Deportivo Alavés,2,1,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 544538,La Liga,2025/26,33,2026-04-21T19:30:00Z,FINISHED,298,Girona FC,90,Real Betis Balompié,2,3,A,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
 544537,La Liga,2025/26,33,2026-04-22T17:00:00Z,FINISHED,285,Elche CF,78,Club Atlético de Madrid,3,2,H,Estadio Manuel Martínez Valero,Elche,Spanien,38.26218,-0.70107
-544540,La Liga,2025/26,33,2026-04-22T18:00:00Z,FINISHED,92,Real Sociedad de Fútbol,82,Getafe CF,0,1,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544540,La Liga,2025/26,33,2026-04-22T18:00:00Z,FINISHED,92,Real Sociedad de Fútbol,82,Getafe CF,0,1,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544532,La Liga,2025/26,33,2026-04-22T19:30:00Z,FINISHED,81,FC Barcelona,558,RC Celta de Vigo,1,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
 544533,La Liga,2025/26,33,2026-04-23T17:00:00Z,FINISHED,88,Levante UD,559,Sevilla FC,2,0,H,Estadio Ciudad de Valencia,Valencia,Spanien,39.47391,-0.37966
 544539,La Liga,2025/26,33,2026-04-23T18:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,80,RCD Espanyol de Barcelona,1,0,H,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
@@ -3145,10 +3145,10 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544525,La Liga,2025/26,32,2026-04-26T12:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,92,Real Sociedad de Fútbol,3,3,D,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
 544529,La Liga,2025/26,32,2026-04-26T14:15:00Z,FINISHED,1048,Real Oviedo,285,Elche CF,1,2,A,Estadio Nuevo Carlos Tartiere,Oviedo,Spanien,43.36029,-5.84476
 544524,La Liga,2025/26,32,2026-04-26T16:30:00Z,FINISHED,79,CA Osasuna,559,Sevilla FC,2,1,H,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
-544528,La Liga,2025/26,32,2026-04-26T19:00:00Z,FINISHED,94,Villarreal CF,558,RC Celta de Vigo,2,1,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544528,La Liga,2025/26,32,2026-04-26T19:00:00Z,FINISHED,94,Villarreal CF,558,RC Celta de Vigo,2,1,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544523,La Liga,2025/26,32,2026-04-27T19:00:00Z,FINISHED,80,RCD Espanyol de Barcelona,88,Levante UD,0,0,D,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 544546,La Liga,2025/26,34,2026-05-01T19:00:00Z,FINISHED,298,Girona FC,89,RCD Mallorca,0,1,A,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
-544549,La Liga,2025/26,34,2026-05-02T12:00:00Z,FINISHED,94,Villarreal CF,88,Levante UD,5,1,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544549,La Liga,2025/26,34,2026-05-02T12:00:00Z,FINISHED,94,Villarreal CF,88,Levante UD,5,1,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544547,La Liga,2025/26,34,2026-05-02T14:15:00Z,FINISHED,95,Valencia CF,78,Club Atlético de Madrid,0,2,A,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 544541,La Liga,2025/26,34,2026-05-02T16:30:00Z,FINISHED,263,Deportivo Alavés,77,Athletic Club,2,4,A,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 544548,La Liga,2025/26,34,2026-05-02T19:00:00Z,FINISHED,79,CA Osasuna,81,FC Barcelona,1,2,A,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
@@ -3161,8 +3161,8 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544556,La Liga,2025/26,35,2026-05-09T12:00:00Z,FINISHED,285,Elche CF,263,Deportivo Alavés,1,1,D,Estadio Manuel Martínez Valero,Elche,Spanien,38.26218,-0.70107
 544558,La Liga,2025/26,35,2026-05-09T14:15:00Z,FINISHED,559,Sevilla FC,80,RCD Espanyol de Barcelona,2,1,H,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
 544552,La Liga,2025/26,35,2026-05-09T16:30:00Z,FINISHED,78,Club Atlético de Madrid,558,RC Celta de Vigo,0,1,A,Stadium Metropolitano,Madrid,Spanien,40.4165,-3.70256
-544557,La Liga,2025/26,35,2026-05-09T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,90,Real Betis Balompié,2,2,D,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
-544555,La Liga,2025/26,35,2026-05-10T12:00:00Z,FINISHED,89,RCD Mallorca,94,Villarreal CF,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544557,La Liga,2025/26,35,2026-05-09T19:00:00Z,FINISHED,92,Real Sociedad de Fútbol,90,Real Betis Balompié,2,2,D,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
+544555,La Liga,2025/26,35,2026-05-10T12:00:00Z,FINISHED,89,RCD Mallorca,94,Villarreal CF,1,1,D,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544551,La Liga,2025/26,35,2026-05-10T14:15:00Z,FINISHED,77,Athletic Club,95,Valencia CF,0,1,A,Estadio San Mamés,Bilbao,Spanien,43.26271,-2.92528
 544559,La Liga,2025/26,35,2026-05-10T16:30:00Z,FINISHED,1048,Real Oviedo,82,Getafe CF,0,0,D,Estadio Nuevo Carlos Tartiere,Oviedo,Spanien,43.36029,-5.84476
 544553,La Liga,2025/26,35,2026-05-10T19:00:00Z,FINISHED,81,FC Barcelona,86,Real Madrid CF,2,0,H,Olympiastadion Barcelona,Barcelona,Spanien,41.38879,2.15899
@@ -3171,7 +3171,7 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544562,La Liga,2025/26,36,2026-05-12T18:00:00Z,FINISHED,90,Real Betis Balompié,285,Elche CF,2,1,H,Estadio Benito Villamarín,Sevilla,Spanien,37.38283,-5.97317
 544567,La Liga,2025/26,36,2026-05-12T19:30:00Z,FINISHED,79,CA Osasuna,78,Club Atlético de Madrid,1,2,A,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 544566,La Liga,2025/26,36,2026-05-13T17:00:00Z,FINISHED,80,RCD Espanyol de Barcelona,77,Athletic Club,2,0,H,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
-544569,La Liga,2025/26,36,2026-05-13T17:00:00Z,FINISHED,94,Villarreal CF,559,Sevilla FC,2,3,A,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544569,La Liga,2025/26,36,2026-05-13T17:00:00Z,FINISHED,94,Villarreal CF,559,Sevilla FC,2,3,A,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
 544561,La Liga,2025/26,36,2026-05-13T19:30:00Z,FINISHED,263,Deportivo Alavés,81,FC Barcelona,1,0,H,Estadio Mendizorrotza,Vitoria-Gasteiz,Spanien,42.84998,-2.67268
 544564,La Liga,2025/26,36,2026-05-13T19:30:00Z,FINISHED,82,Getafe CF,89,RCD Mallorca,3,1,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
 544568,La Liga,2025/26,36,2026-05-14T17:00:00Z,FINISHED,95,Valencia CF,87,Rayo Vallecano de Madrid,1,1,D,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
@@ -3182,7 +3182,7 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544574,La Liga,2025/26,37,2026-05-17T17:00:00Z,FINISHED,285,Elche CF,82,Getafe CF,1,0,H,Estadio Manuel Martínez Valero,Elche,Spanien,38.26218,-0.70107
 544575,La Liga,2025/26,37,2026-05-17T17:00:00Z,FINISHED,88,Levante UD,89,RCD Mallorca,2,0,H,Estadio Ciudad de Valencia,Valencia,Spanien,39.47391,-0.37966
 544576,La Liga,2025/26,37,2026-05-17T17:00:00Z,FINISHED,87,Rayo Vallecano de Madrid,94,Villarreal CF,2,0,H,Campo de Fútbol de Vallecas,Madrid,Spanien,40.4165,-3.70256
-544577,La Liga,2025/26,37,2026-05-17T17:00:00Z,FINISHED,92,Real Sociedad de Fútbol,95,Valencia CF,3,4,A,Estadio Anoeta,San Sebastián,Spanien,18.33662,-66.99018
+544577,La Liga,2025/26,37,2026-05-17T17:00:00Z,FINISHED,92,Real Sociedad de Fútbol,95,Valencia CF,3,4,A,Estadio Anoeta,San Sebastián,Spanien,43.3014,-1.9736
 544578,La Liga,2025/26,37,2026-05-17T17:00:00Z,FINISHED,1048,Real Oviedo,263,Deportivo Alavés,0,1,A,Estadio Nuevo Carlos Tartiere,Oviedo,Spanien,43.36029,-5.84476
 544579,La Liga,2025/26,37,2026-05-17T17:00:00Z,FINISHED,79,CA Osasuna,80,RCD Espanyol de Barcelona,1,2,A,Estadio El Sadar,Pamplona,Spanien,42.81687,-1.64323
 544580,La Liga,2025/26,37,2026-05-17T17:00:00Z,FINISHED,559,Sevilla FC,86,Real Madrid CF,0,1,A,Estadio Ramón Sánchez Pizjuán,Sevilla,Spanien,37.38283,-5.97317
@@ -3192,8 +3192,8 @@ match_id,liga,saison,spieltag,anstoss_utc,status,heim_id,heim_team,gast_id,gast_
 544583,La Liga,2025/26,38,2026-05-23T19:00:00Z,FINISHED,558,RC Celta de Vigo,559,Sevilla FC,1,0,H,Estadio Balaídos,Vigo,Spanien,42.23282,-8.72264
 544584,La Liga,2025/26,38,2026-05-23T19:00:00Z,FINISHED,80,RCD Espanyol de Barcelona,92,Real Sociedad de Fútbol,1,1,D,RCDE Stadium,Cornellà de Llobregat,Spanien,41.35,2.08333
 544585,La Liga,2025/26,38,2026-05-23T19:00:00Z,FINISHED,82,Getafe CF,79,CA Osasuna,1,0,H,Coliseum,Getafe,Spanien,40.30571,-3.73295
-544586,La Liga,2025/26,38,2026-05-23T19:00:00Z,FINISHED,89,RCD Mallorca,1048,Real Oviedo,3,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,18.71673,-91.66202
+544586,La Liga,2025/26,38,2026-05-23T19:00:00Z,FINISHED,89,RCD Mallorca,1048,Real Oviedo,3,0,H,Iberostar Estadi,Palma de Mallorca,Spanien,39.59,2.63
 544587,La Liga,2025/26,38,2026-05-23T19:00:00Z,FINISHED,86,Real Madrid CF,77,Athletic Club,4,2,H,Estadio Santiago Bernabéu,Madrid,Spanien,40.4165,-3.70256
 544589,La Liga,2025/26,38,2026-05-23T19:00:00Z,FINISHED,95,Valencia CF,81,FC Barcelona,3,1,H,Estadio Mestalla,Valencia,Spanien,39.47391,-0.37966
 544590,La Liga,2025/26,38,2026-05-23T19:00:00Z,FINISHED,298,Girona FC,285,Elche CF,1,1,D,Estadi Municipal de Montilivi,Girona,Spanien,41.98311,2.82493
-544588,La Liga,2025/26,38,2026-05-24T19:00:00Z,FINISHED,94,Villarreal CF,78,Club Atlético de Madrid,5,1,H,Estadio de la Cerámica,Villarreal,Spanien,38.72572,-7.21533
+544588,La Liga,2025/26,38,2026-05-24T19:00:00Z,FINISHED,94,Villarreal CF,78,Club Atlético de Madrid,5,1,H,Estadio de la Cerámica,Villarreal,Spanien,39.9441,-0.1036
