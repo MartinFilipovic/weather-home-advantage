@@ -1,5 +1,6 @@
 # Geheimer API-Token – NIE hochladen
 token.txt
+pg_password.txt
 
 # Python
 __pycache__/
