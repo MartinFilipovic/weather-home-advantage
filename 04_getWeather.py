@@ -45,8 +45,11 @@ hourly_vars = (
 
 print(
     f"Starting weather data retrieval for {len(df)} matches (Kickoff to +2h"
-    " window)...\n"
+    " window)...\n",
+    flush=True,
 )
+
+session = requests.Session()  # ADDED: reuse connection
 
 # Iterate through each game record
 for idx, row in df.iterrows():
@@ -59,7 +62,8 @@ for idx, row in df.iterrows():
   if pd.isna(lat) or pd.isna(lon) or pd.isna(anstoss_utc):
     print(
         f"✖ [Record {idx+1}/{len(df)}] Match ID: {match_id} -> Missing"
-        " coordinates or kickoff time."
+        " coordinates or kickoff time.",
+        flush=True,
     )
     continue
 
@@ -76,7 +80,20 @@ for idx, row in df.iterrows():
   }
 
   try:
-    response = requests.get(base_url, params=params, timeout=15)
+    # CHANGED: retry with backoff + session + (connect, read) timeout
+    response = None
+    for attempt in range(4):
+      response = session.get(base_url, params=params, timeout=(5, 30))
+      if response.status_code == 200 or response.status_code not in (
+          429,
+          500,
+          502,
+          503,
+          504,
+      ):
+        break
+      time.sleep(2**attempt + 0.5)
+
     if response.status_code == 200:
       data = response.json()
       hourly = data.get("hourly", {})
@@ -166,20 +183,29 @@ for idx, row in df.iterrows():
           f" {date_str} {kickoff_hour}:00 UTC) -> Temp:"
           f" {df.at[idx, 'temperatur_mittel']}°C, Rain:"
           f" {df.at[idx, 'regen_summe']}mm, Wind:"
-          f" {df.at[idx, 'wind_mittel']}km/h"
+          f" {df.at[idx, 'wind_mittel']}km/h",
+          flush=True,
       )
     else:
       print(
           f"✖ [Record {idx+1}/{len(df)}] Match ID: {match_id} -> API error"
-          f" status {response.status_code}"
+          f" status {response.status_code}",
+          flush=True,
       )
 
   except Exception as e:
-    print(f"✖ [Record {idx+1}/{len(df)}] Match ID: {match_id} -> Error: {e}")
+    print(
+        f"✖ [Record {idx+1}/{len(df)}] Match ID: {match_id} -> Error: {e}",
+        flush=True,
+    )
 
   # Brief pause to respect API rate limits
   time.sleep(0.15)
 
 # Save updated dataset to output file
 df.to_csv(output_file, index=False)
-print(f"\nSuccessfully finished! Enriched dataset saved to {output_file}")
+print(
+    f"\nSuccessfully finished! Enriched dataset saved to {output_file}",
+    flush=True,
+)
+

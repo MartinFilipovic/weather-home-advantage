@@ -23,6 +23,7 @@ if "longitude" not in df.columns:
 
 # Cache dictionary to avoid duplicate API calls for the same city/location
 coord_cache = {}
+session = requests.Session()  # ADDED: reuse connection
 
 base_url = "https://geocoding-api.open-meteo.com/v1/search"
 
@@ -49,24 +50,35 @@ def get_coordinates(city_name):
       "format": "json",
   }
 
-  try:
-    response = requests.get(base_url, params=params, timeout=10)
-    if response.status_code == 200:
-      data = response.json()
-      if "results" in data and len(data["results"]) > 0:
-        lat = data["results"][0].get("latitude")
-        lon = data["results"][0].get("longitude")
-        coord_cache[city_name] = (lat, lon)
-        return lat, lon
-  except Exception as e:
-    print(f"[{city_name}] Error fetching coordinates: {e}")
+  # CHANGED: retry transient timeouts / rate limits with backoff
+  for attempt in range(4):
+    try:
+      response = session.get(base_url, params=params, timeout=(5, 25))
+      if response.status_code == 200:
+        data = response.json()
+        if "results" in data and len(data["results"]) > 0:
+          lat = data["results"][0].get("latitude")
+          lon = data["results"][0].get("longitude")
+          coord_cache[city_name] = (lat, lon)
+          return lat, lon
+        return None, None
+      if response.status_code in (429, 500, 502, 503, 504):
+        time.sleep(2**attempt + 0.5)
+        continue
+      break
+    except requests.RequestException as e:
+      if attempt == 3:
+        print(f"[{city_name}] Error fetching coordinates: {e}", flush=True)
+      else:
+        time.sleep(2**attempt + 0.5)
 
   return None, None
 
 
 print(
     f"Starting coordinate retrieval for {len(df)} records (Real-time Console"
-    " Logs):\n"
+    " Logs):\n",
+    flush=True,
 )
 
 # Iterate through dataset rows with real-time feedback
@@ -83,12 +95,14 @@ for idx, row in df.iterrows():
   if lat is not None and lon is not None:
     print(
         f"✔ [Record {idx+1}/{len(df)}] Match ID: {match_id} | Team:"
-        f" {heim_team} | City: {city} -> Lat: {lat}, Lon: {lon}"
+        f" {heim_team} | City: {city} -> Lat: {lat}, Lon: {lon}",
+        flush=True,
     )
   else:
     print(
         f"✖ [Record {idx+1}/{len(df)}] Match ID: {match_id} | Team:"
-        f" {heim_team} | City: {city} -> Coordinates not found!"
+        f" {heim_team} | City: {city} -> Coordinates not found!",
+        flush=True,
     )
 
   # Brief sleep to respect API rate limits
@@ -96,4 +110,7 @@ for idx, row in df.iterrows():
 
 # Save the updated dataset back to the data folder
 df.to_csv(output_file, index=False)
-print(f"\nSuccessfully finished! Final dataset saved to {output_file}")
+print(
+    f"\nSuccessfully finished! Final dataset saved to {output_file}",
+    flush=True,
+)
