@@ -1,0 +1,8 @@
+,Stage,Rows,Lost vs raw,Added vs raw,Duplicates
+0,Raw,3198,0,0,0
+1,Venues,3198,0,0,0
+2,Coordinates,3198,0,0,0
+3,Weather CSV,3198,0,0,0
+4,SQLite weather,3198,0,0,0
+5,SQLite matches,3197,1,0,0
+6,Joined,3197,1,0,0
