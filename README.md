@@ -1,31 +1,32 @@
 # Weather Conditions and Home Advantage
-### A Comparative Analysis of European Football Leagues
+*A Comparative Analysis of European Football Leagues*
 
-Data Analytics Project – Martin, Hebron, Benjamin
+ZHAW · Data Analytics · Group 38 · Benjamin Anderegg, Martin Filipović and Hebron Dawit
 
-**Research question:** How are weather conditions at kick-off associated with match outcomes and home advantage, and do these associations differ between leagues with different climates?
+**Research question**
+How are weather conditions during matches associated with match outcomes (home win, draw or away win) in the Premier League, Bundesliga and La Liga, and do these associations differ across the three leagues?
 
-## Data
-| Source | Content | Method |
-|---|---|---|
-| [football-data.org](https://www.football-data.org) | Matches: Premier League, Bundesliga, La Liga, seasons 2023/24–2025/26 (3,198 matches) | Web API |
-| [Open-Meteo](https://open-meteo.com) | Hourly historical weather at each stadium | Web API |
-| Wikipedia | Stadiums: coordinates, capacity, roof | Web scraping |
+## Data and findings
 
-## Status
-- [x] Match data collected (`01_spiele_sammeln.py` → `data/spiele_roh.csv`)
-- [ ] Data cleaning + SQLite database (Martin)
-- [ ] Stadiums + weather (Hebron)
-- [ ] EDA + model (Benjamin)
+We matched [football-data.org](https://www.football-data.org/) fixtures with [Open-Meteo](https://open-meteo.com/) weather at home locations across 2023/24–2025/26. Excluding one awarded fixture left **3,197 finished matches and 72 clubs**. Three hourly observations starting in the kick-off hour approximate match conditions.
 
-## Setup
-1. Install Python and run `pip install requests pandas`
-2. Create a file `token.txt` in this folder containing only your [football-data.org](https://www.football-data.org/client/register) API token (this file is ignored by Git and never uploaded)
-3. Run the scripts in order: `python 01_spiele_sammeln.py`, `python 02_teams_liste.py`
+Home wins outnumbered away wins in all three leagues. Home-win rates were 43.5% in harsh and 43.9% in mild conditions. Weather did not consistently improve classification beyond league and team information.
 
-## Files
-| File | Purpose |
+## Run or extend the analysis
+
+Start with [notebook 09](09_final_analysis.ipynb). Run the following from the repository root in a Codespace with Python 3.14.2.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-analysis.txt
+```
+
+Select the `.venv` kernel in VS Code and run notebook 09 in order. It reads the corrected SQLite database in read-only mode. No API credentials or new data collection are needed. See the [reproduction guide](docs/reproduction.md) before changing tagged cells.
+
+| Resource | Purpose |
 |---|---|
-| `test_api.py` | Tests which seasons the free API tier provides |
-| `01_spiele_sammeln.py` | Downloads all matches → `data/spiele_roh.csv` |
-| `02_teams_liste.py` | Lists all home teams → `data/teams.csv` |
+| Scripts and notebooks 01–08 | Collection, integration, SQLite, geography, earlier analysis, corrections and PostgreSQL |
+| [Figures](outputs/figures/) and [tables](outputs/tables/) | EDA, statistical tests, logistic regression, evaluation and K-Means |
+| [Source comparison](docs/upstream_01ccbb0.md) | Coordinate checks and sensitivity to alternative weather records |
+| [Research questions](docs/research_questions.md) and [AI usage](docs/ai_usage.md) | Scope, contributions and checks |
